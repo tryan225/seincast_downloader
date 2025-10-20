@@ -1,0 +1,2630 @@
+2025-10-20 11:24:26,607 - INFO - Starting Seincast downloader...
+2025-10-20 11:24:26,608 - INFO - Fetching available months from main page...
+2025-10-20 11:24:27,343 - INFO - Found 49 archive months
+2025-10-20 11:24:27,343 - INFO - Processing 2014-07
+2025-10-20 11:24:27,343 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/07
+2025-10-20 11:24:27,423 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:28,425 - INFO - Processing 2014-08
+2025-10-20 11:24:28,426 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/08
+2025-10-20 11:24:28,516 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:29,522 - INFO - Processing 2014-09
+2025-10-20 11:24:29,522 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/09
+2025-10-20 11:24:29,615 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:30,620 - INFO - Processing 2014-10
+2025-10-20 11:24:30,621 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/10
+2025-10-20 11:24:30,710 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:31,715 - INFO - Processing 2014-11
+2025-10-20 11:24:31,716 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/11
+2025-10-20 11:24:31,979 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:32,985 - INFO - Processing 2014-12
+2025-10-20 11:24:32,985 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/12
+2025-10-20 11:24:33,088 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:34,093 - INFO - Processing 2015-01
+2025-10-20 11:24:34,094 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/01
+2025-10-20 11:24:34,368 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:35,373 - INFO - Processing 2015-02
+2025-10-20 11:24:35,374 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/02
+2025-10-20 11:24:35,644 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:36,649 - INFO - Processing 2015-03
+2025-10-20 11:24:36,650 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/03
+2025-10-20 11:24:36,744 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:37,750 - INFO - Processing 2015-04
+2025-10-20 11:24:37,750 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/04
+2025-10-20 11:24:37,875 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:38,881 - INFO - Processing 2015-05
+2025-10-20 11:24:38,881 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/05
+2025-10-20 11:24:38,974 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:39,979 - INFO - Processing 2015-06
+2025-10-20 11:24:39,980 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/06
+2025-10-20 11:24:40,066 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:41,072 - INFO - Processing 2015-07
+2025-10-20 11:24:41,073 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/07
+2025-10-20 11:24:41,176 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:42,182 - INFO - Processing 2015-08
+2025-10-20 11:24:42,183 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/08
+2025-10-20 11:24:42,278 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:43,284 - INFO - Processing 2015-09
+2025-10-20 11:24:43,284 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/09
+2025-10-20 11:24:43,377 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:44,381 - INFO - Processing 2015-10
+2025-10-20 11:24:44,382 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/10
+2025-10-20 11:24:44,481 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:45,481 - INFO - Processing 2015-11
+2025-10-20 11:24:45,481 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/11
+2025-10-20 11:24:45,581 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:46,587 - INFO - Processing 2015-12
+2025-10-20 11:24:46,588 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/12
+2025-10-20 11:24:46,717 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:47,723 - INFO - Processing 2016-01
+2025-10-20 11:24:47,723 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/01
+2025-10-20 11:24:47,852 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:48,857 - INFO - Processing 2016-02
+2025-10-20 11:24:48,858 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/02
+2025-10-20 11:24:48,965 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:49,966 - INFO - Processing 2016-03
+2025-10-20 11:24:49,967 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/03
+2025-10-20 11:24:50,067 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:51,072 - INFO - Processing 2016-04
+2025-10-20 11:24:51,073 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/04
+2025-10-20 11:24:51,177 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:52,180 - INFO - Processing 2016-05
+2025-10-20 11:24:52,180 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/05
+2025-10-20 11:24:52,286 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:53,289 - INFO - Processing 2016-06
+2025-10-20 11:24:53,290 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/06
+2025-10-20 11:24:53,565 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:54,569 - INFO - Processing 2016-07
+2025-10-20 11:24:54,571 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/07
+2025-10-20 11:24:54,678 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:55,679 - INFO - Processing 2016-08
+2025-10-20 11:24:55,680 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/08
+2025-10-20 11:24:55,788 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:56,793 - INFO - Processing 2016-09
+2025-10-20 11:24:56,794 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/09
+2025-10-20 11:24:56,900 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:57,905 - INFO - Processing 2016-10
+2025-10-20 11:24:57,906 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/10
+2025-10-20 11:24:58,010 - INFO - Found 0 episodes in this month
+2025-10-20 11:24:59,015 - INFO - Processing 2016-11
+2025-10-20 11:24:59,015 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/11
+2025-10-20 11:24:59,134 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:00,140 - INFO - Processing 2016-12
+2025-10-20 11:25:00,140 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/12
+2025-10-20 11:25:00,489 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:01,492 - INFO - Processing 2017-01
+2025-10-20 11:25:01,493 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/01
+2025-10-20 11:25:01,735 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:02,741 - INFO - Processing 2017-02
+2025-10-20 11:25:02,742 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/02
+2025-10-20 11:25:02,986 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:03,992 - INFO - Processing 2017-03
+2025-10-20 11:25:03,992 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/03
+2025-10-20 11:25:04,101 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:05,106 - INFO - Processing 2017-04
+2025-10-20 11:25:05,108 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/04
+2025-10-20 11:25:05,336 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:06,341 - INFO - Processing 2017-05
+2025-10-20 11:25:06,342 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/05
+2025-10-20 11:25:06,466 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:07,472 - INFO - Processing 2017-06
+2025-10-20 11:25:07,473 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/06
+2025-10-20 11:25:07,586 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:08,592 - INFO - Processing 2017-07
+2025-10-20 11:25:08,593 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/07
+2025-10-20 11:25:08,693 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:09,700 - INFO - Processing 2017-08
+2025-10-20 11:25:09,700 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/08
+2025-10-20 11:25:09,837 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:10,842 - INFO - Processing 2017-09
+2025-10-20 11:25:10,843 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/09
+2025-10-20 11:25:10,962 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:11,968 - INFO - Processing 2017-10
+2025-10-20 11:25:11,968 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/10
+2025-10-20 11:25:12,108 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:13,114 - INFO - Processing 2017-11
+2025-10-20 11:25:13,114 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/11
+2025-10-20 11:25:13,438 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:14,441 - INFO - Processing 2017-12
+2025-10-20 11:25:14,441 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/12
+2025-10-20 11:25:14,556 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:15,559 - INFO - Processing 2018-01
+2025-10-20 11:25:15,559 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/01
+2025-10-20 11:25:15,665 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:16,671 - INFO - Processing 2018-02
+2025-10-20 11:25:16,672 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/02
+2025-10-20 11:25:16,792 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:17,798 - INFO - Processing 2018-03
+2025-10-20 11:25:17,799 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/03
+2025-10-20 11:25:17,919 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:18,925 - INFO - Processing 2018-04
+2025-10-20 11:25:18,925 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/04
+2025-10-20 11:25:19,016 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:20,017 - INFO - Processing 2018-05
+2025-10-20 11:25:20,018 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/05
+2025-10-20 11:25:20,154 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:21,160 - INFO - Processing 2021-05
+2025-10-20 11:25:21,161 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2021/05
+2025-10-20 11:25:21,262 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:22,266 - INFO - Processing 2021-08
+2025-10-20 11:25:22,267 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2021/08
+2025-10-20 11:25:22,371 - INFO - Found 0 episodes in this month
+2025-10-20 11:25:23,378 - INFO - Saved episodes data to seincast_episodes/episodes_data.json
+2025-10-20 11:25:23,378 - INFO - Starting download of 0 episodes...
+2025-10-20 11:25:23,378 - INFO - Download complete! 0/0 episodes downloaded successfully
+2025-10-20 11:38:49,696 - INFO - Starting Seincast downloader...
+2025-10-20 11:38:49,696 - INFO - Fetching available months from main page...
+2025-10-20 11:38:50,454 - INFO - Found 49 archive months
+2025-10-20 11:38:50,454 - INFO - Processing 2014-07
+2025-10-20 11:38:50,454 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/07
+2025-10-20 11:38:50,536 - INFO - Found 2 tables on page
+2025-10-20 11:38:50,536 - INFO - Table 0: classes=[], id=wp-calendar
+2025-10-20 11:38:50,536 - INFO -   - Has 7 rows
+2025-10-20 11:38:50,536 - INFO - Table 1: classes=[], id=None
+2025-10-20 11:38:50,536 - INFO -   - Has 10 rows
+2025-10-20 11:38:50,537 - INFO -   - Row 0 looks like episode data: Fri, 25 July 2014Seincast 004 - The RobberyTurn off "The Bold and the Beautiful" and stop waiting fo...
+2025-10-20 11:38:50,542 - INFO -   - Successfully parsed episode: 
+2025-10-20 11:38:50,542 - INFO -   - Row 2 looks like episode data: Fri, 18 July 2014Seincast 003 - The Stake Out"No! No! YOU had wooden teeth! YOU had wooden teeth! I ...
+2025-10-20 11:38:50,543 - INFO -   - Successfully parsed episode: 
+2025-10-20 11:38:50,543 - INFO - Found 23 potential episode links
+2025-10-20 11:38:50,543 - INFO - Episode link: Seincast 004 - The Robbery -> http://seincast.libsyn.com/seincast-004-the-robbery
+2025-10-20 11:38:50,543 - INFO - Episode link: Seincast004_The_Robbery.mp3 -> http://traffic.libsyn.com/seincast/Seincast004_The_Robbery.mp3?dest-id=207225
+2025-10-20 11:38:50,543 - INFO - Episode link: Seincast 003 - The Stake Out -> http://seincast.libsyn.com/seincast-003-the-stake-out
+2025-10-20 11:38:50,543 - INFO - Found 2 episodes in this month
+2025-10-20 11:38:51,551 - INFO - Saved episodes data to seincast_episodes/episodes_data.json
+2025-10-20 11:38:51,552 - INFO - Starting download of 2 episodes...
+2025-10-20 11:38:51,552 - INFO - Progress: 1/2
+2025-10-20 11:38:51,552 - INFO - Downloading: 
+2025-10-20 11:38:54,904 - INFO - Downloaded: .mp3
+2025-10-20 11:38:56,907 - INFO - Progress: 2/2
+2025-10-20 11:38:56,908 - INFO - Already exists: .mp3
+2025-10-20 11:38:58,909 - INFO - Download complete! 2/2 episodes downloaded successfully
+2025-10-20 11:42:31,119 - INFO - Starting Seincast downloader...
+2025-10-20 11:42:31,119 - INFO - Fetching available months from main page...
+2025-10-20 11:42:31,838 - INFO - Found 49 archive months
+2025-10-20 11:42:31,838 - INFO - Processing 2014-07
+2025-10-20 11:42:31,838 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/07
+2025-10-20 11:42:31,915 - INFO - Found 2 tables on page
+2025-10-20 11:42:31,915 - INFO - Table 0: 7 rows
+2025-10-20 11:42:31,915 - INFO - Table 1: 10 rows
+2025-10-20 11:42:31,915 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:42:31,918 - INFO - Successfully parsed: Seincast 004 - The Robbery
+2025-10-20 11:42:31,918 - INFO - Successfully parsed: Twitter
+2025-10-20 11:42:31,919 - INFO - Successfully parsed: Twitter
+2025-10-20 11:42:31,919 - INFO - Successfully parsed: Twitter
+2025-10-20 11:42:31,919 - INFO - Successfully parsed: Twitter
+2025-10-20 11:42:31,919 - INFO - Found 5 episodes in this month
+2025-10-20 11:42:32,922 - INFO - Processing 2014-08
+2025-10-20 11:42:32,922 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/08
+2025-10-20 11:42:33,006 - INFO - Found 2 tables on page
+2025-10-20 11:42:33,006 - INFO - Table 0: 8 rows
+2025-10-20 11:42:33,006 - INFO - Table 1: 10 rows
+2025-10-20 11:42:33,007 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:42:33,007 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:42:33,007 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:42:33,007 - INFO - Successfully parsed: here to subscribe via iTunes
+2025-10-20 11:42:33,007 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:42:33,008 - INFO - Successfully parsed: iTunes
+2025-10-20 11:42:33,008 - INFO - Found 5 episodes in this month
+2025-10-20 11:42:34,013 - INFO - Processing 2014-09
+2025-10-20 11:42:34,013 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/09
+2025-10-20 11:42:34,099 - INFO - Found 2 tables on page
+2025-10-20 11:42:34,099 - INFO - Table 0: 7 rows
+2025-10-20 11:42:34,099 - INFO - Table 1: 8 rows
+2025-10-20 11:42:34,100 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:42:34,100 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:42:34,100 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:42:34,100 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:42:34,101 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:42:34,101 - INFO - Found 4 episodes in this month
+2025-10-20 11:42:35,102 - INFO - Processing 2014-10
+2025-10-20 11:42:35,102 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/10
+2025-10-20 11:42:35,183 - INFO - Found 2 tables on page
+2025-10-20 11:42:35,184 - INFO - Table 0: 7 rows
+2025-10-20 11:42:35,184 - INFO - Table 1: 10 rows
+2025-10-20 11:42:35,184 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:42:35,184 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:42:35,185 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:42:35,185 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:42:35,185 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:42:35,185 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:42:35,185 - INFO - Found 5 episodes in this month
+2025-10-20 11:42:36,188 - INFO - Processing 2014-11
+2025-10-20 11:42:36,188 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/11
+2025-10-20 11:42:36,270 - INFO - Found 2 tables on page
+2025-10-20 11:42:36,270 - INFO - Table 0: 8 rows
+2025-10-20 11:42:36,271 - INFO - Table 1: 8 rows
+2025-10-20 11:42:36,271 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:42:36,271 - INFO - Successfully parsed: @seincast
+2025-10-20 11:42:36,271 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:42:36,272 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:42:36,272 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:42:36,272 - INFO - Found 4 episodes in this month
+2025-10-20 11:42:37,277 - INFO - Processing 2014-12
+2025-10-20 11:42:37,277 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/12
+2025-10-20 11:42:37,373 - INFO - Found 2 tables on page
+2025-10-20 11:42:37,373 - INFO - Table 0: 7 rows
+2025-10-20 11:42:37,373 - INFO - Table 1: 10 rows
+2025-10-20 11:42:37,374 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:42:37,374 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:42:37,375 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:42:37,375 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:42:37,375 - INFO - Successfully parsed: Pinterest
+2025-10-20 11:42:37,376 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:42:37,376 - INFO - Found 5 episodes in this month
+2025-10-20 11:42:38,381 - INFO - Processing 2015-01
+2025-10-20 11:42:38,382 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/01
+2025-10-20 11:42:38,474 - INFO - Found 2 tables on page
+2025-10-20 11:42:38,474 - INFO - Table 0: 7 rows
+2025-10-20 11:42:38,474 - INFO - Table 1: 10 rows
+2025-10-20 11:42:38,475 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:42:38,475 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:38,475 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:38,476 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:38,476 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:42:38,477 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:42:38,477 - INFO - Found 5 episodes in this month
+2025-10-20 11:42:39,482 - INFO - Processing 2015-02
+2025-10-20 11:42:39,482 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/02
+2025-10-20 11:42:39,574 - INFO - Found 2 tables on page
+2025-10-20 11:42:39,574 - INFO - Table 0: 7 rows
+2025-10-20 11:42:39,574 - INFO - Table 1: 10 rows
+2025-10-20 11:42:39,574 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:42:39,575 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:39,575 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:39,575 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:39,576 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:39,576 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:39,576 - INFO - Found 5 episodes in this month
+2025-10-20 11:42:40,581 - INFO - Processing 2015-03
+2025-10-20 11:42:40,582 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/03
+2025-10-20 11:42:40,672 - INFO - Found 2 tables on page
+2025-10-20 11:42:40,672 - INFO - Table 0: 8 rows
+2025-10-20 11:42:40,673 - INFO - Table 1: 8 rows
+2025-10-20 11:42:40,673 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:42:40,673 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:40,674 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:40,674 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:40,675 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:40,675 - INFO - Found 4 episodes in this month
+2025-10-20 11:42:41,680 - INFO - Processing 2015-04
+2025-10-20 11:42:41,680 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/04
+2025-10-20 11:42:41,795 - INFO - Found 2 tables on page
+2025-10-20 11:42:41,795 - INFO - Table 0: 7 rows
+2025-10-20 11:42:41,796 - INFO - Table 1: 14 rows
+2025-10-20 11:42:41,796 - INFO - Table 1 contains 7 episode rows
+2025-10-20 11:42:41,797 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:41,797 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:41,797 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:41,798 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:41,798 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:41,798 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:41,798 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:41,798 - INFO - Found 7 episodes in this month
+2025-10-20 11:42:42,807 - INFO - Processing 2015-05
+2025-10-20 11:42:42,807 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/05
+2025-10-20 11:42:42,887 - INFO - Found 2 tables on page
+2025-10-20 11:42:42,887 - INFO - Table 0: 8 rows
+2025-10-20 11:42:42,887 - INFO - Table 1: 8 rows
+2025-10-20 11:42:42,887 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:42:42,888 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:42,888 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:42,888 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:42,888 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:42,888 - INFO - Found 4 episodes in this month
+2025-10-20 11:42:43,894 - INFO - Processing 2015-06
+2025-10-20 11:42:43,894 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/06
+2025-10-20 11:42:43,979 - INFO - Found 2 tables on page
+2025-10-20 11:42:43,979 - INFO - Table 0: 7 rows
+2025-10-20 11:42:43,979 - INFO - Table 1: 8 rows
+2025-10-20 11:42:43,980 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:42:43,980 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:43,981 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:43,981 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:43,981 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:43,981 - INFO - Found 4 episodes in this month
+2025-10-20 11:42:44,990 - INFO - Processing 2015-07
+2025-10-20 11:42:44,990 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/07
+2025-10-20 11:42:45,079 - INFO - Found 2 tables on page
+2025-10-20 11:42:45,079 - INFO - Table 0: 7 rows
+2025-10-20 11:42:45,079 - INFO - Table 1: 10 rows
+2025-10-20 11:42:45,080 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:42:45,080 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:45,080 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:45,081 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:45,081 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:45,081 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:45,081 - INFO - Found 5 episodes in this month
+2025-10-20 11:42:46,089 - INFO - Processing 2015-08
+2025-10-20 11:42:46,089 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/08
+2025-10-20 11:42:46,179 - INFO - Found 2 tables on page
+2025-10-20 11:42:46,180 - INFO - Table 0: 8 rows
+2025-10-20 11:42:46,180 - INFO - Table 1: 10 rows
+2025-10-20 11:42:46,180 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:42:46,181 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:46,181 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:46,181 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:46,182 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:46,182 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:46,182 - INFO - Found 5 episodes in this month
+2025-10-20 11:42:47,190 - INFO - Processing 2015-09
+2025-10-20 11:42:47,191 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/09
+2025-10-20 11:42:47,275 - INFO - Found 2 tables on page
+2025-10-20 11:42:47,276 - INFO - Table 0: 7 rows
+2025-10-20 11:42:47,276 - INFO - Table 1: 6 rows
+2025-10-20 11:42:47,276 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:42:47,276 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:47,277 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:47,277 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:42:47,277 - INFO - Found 3 episodes in this month
+2025-10-20 11:42:48,281 - INFO - Processing 2015-10
+2025-10-20 11:42:48,282 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/10
+2025-10-20 11:42:48,381 - INFO - Found 2 tables on page
+2025-10-20 11:42:48,381 - INFO - Table 0: 7 rows
+2025-10-20 11:42:48,382 - INFO - Table 1: 10 rows
+2025-10-20 11:42:48,382 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:42:48,383 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:48,383 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:48,384 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:48,384 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:48,384 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:48,384 - INFO - Found 5 episodes in this month
+2025-10-20 11:42:49,390 - INFO - Processing 2015-11
+2025-10-20 11:42:49,391 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/11
+2025-10-20 11:42:49,480 - INFO - Found 2 tables on page
+2025-10-20 11:42:49,480 - INFO - Table 0: 8 rows
+2025-10-20 11:42:49,480 - INFO - Table 1: 8 rows
+2025-10-20 11:42:49,481 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:42:49,481 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:49,481 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:49,482 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:49,482 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:49,482 - INFO - Found 4 episodes in this month
+2025-10-20 11:42:50,490 - INFO - Processing 2015-12
+2025-10-20 11:42:50,491 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/12
+2025-10-20 11:42:50,582 - INFO - Found 2 tables on page
+2025-10-20 11:42:50,582 - INFO - Table 0: 7 rows
+2025-10-20 11:42:50,583 - INFO - Table 1: 10 rows
+2025-10-20 11:42:50,583 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:42:50,584 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:50,584 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:50,584 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:50,585 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:50,585 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:50,585 - INFO - Found 5 episodes in this month
+2025-10-20 11:42:51,590 - INFO - Processing 2016-01
+2025-10-20 11:42:51,591 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/01
+2025-10-20 11:42:51,692 - INFO - Found 2 tables on page
+2025-10-20 11:42:51,692 - INFO - Table 0: 8 rows
+2025-10-20 11:42:51,693 - INFO - Table 1: 10 rows
+2025-10-20 11:42:51,693 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:42:51,694 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:51,695 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:51,695 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:51,696 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:51,696 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:51,696 - INFO - Found 5 episodes in this month
+2025-10-20 11:42:52,702 - INFO - Processing 2016-02
+2025-10-20 11:42:52,702 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/02
+2025-10-20 11:42:52,803 - INFO - Found 2 tables on page
+2025-10-20 11:42:52,804 - INFO - Table 0: 7 rows
+2025-10-20 11:42:52,804 - INFO - Table 1: 8 rows
+2025-10-20 11:42:52,805 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:42:52,805 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:52,806 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:52,806 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:52,807 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:52,807 - INFO - Found 4 episodes in this month
+2025-10-20 11:42:53,812 - INFO - Processing 2016-03
+2025-10-20 11:42:53,812 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/03
+2025-10-20 11:42:53,899 - INFO - Found 2 tables on page
+2025-10-20 11:42:53,899 - INFO - Table 0: 7 rows
+2025-10-20 11:42:53,899 - INFO - Table 1: 4 rows
+2025-10-20 11:42:53,899 - INFO - Table 1 contains 2 episode rows
+2025-10-20 11:42:53,899 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:53,900 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:53,900 - INFO - Found 2 episodes in this month
+2025-10-20 11:42:54,907 - INFO - Processing 2016-04
+2025-10-20 11:42:54,908 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/04
+2025-10-20 11:42:55,001 - INFO - Found 2 tables on page
+2025-10-20 11:42:55,001 - INFO - Table 0: 7 rows
+2025-10-20 11:42:55,002 - INFO - Table 1: 8 rows
+2025-10-20 11:42:55,002 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:42:55,003 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:55,003 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:55,004 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:55,005 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:55,005 - INFO - Found 4 episodes in this month
+2025-10-20 11:42:56,010 - INFO - Processing 2016-05
+2025-10-20 11:42:56,010 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/05
+2025-10-20 11:42:56,100 - INFO - Found 2 tables on page
+2025-10-20 11:42:56,100 - INFO - Table 0: 8 rows
+2025-10-20 11:42:56,100 - INFO - Table 1: 6 rows
+2025-10-20 11:42:56,101 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:42:56,101 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:56,102 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:56,102 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:56,102 - INFO - Found 3 episodes in this month
+2025-10-20 11:42:57,108 - INFO - Processing 2016-06
+2025-10-20 11:42:57,109 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/06
+2025-10-20 11:42:57,204 - INFO - Found 2 tables on page
+2025-10-20 11:42:57,204 - INFO - Table 0: 7 rows
+2025-10-20 11:42:57,205 - INFO - Table 1: 10 rows
+2025-10-20 11:42:57,206 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:42:57,206 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:57,207 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:57,207 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:57,208 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:57,208 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:57,208 - INFO - Found 5 episodes in this month
+2025-10-20 11:42:58,214 - INFO - Processing 2016-07
+2025-10-20 11:42:58,214 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/07
+2025-10-20 11:42:58,316 - INFO - Found 2 tables on page
+2025-10-20 11:42:58,316 - INFO - Table 0: 8 rows
+2025-10-20 11:42:58,317 - INFO - Table 1: 12 rows
+2025-10-20 11:42:58,317 - INFO - Table 1 contains 6 episode rows
+2025-10-20 11:42:58,318 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:58,318 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:58,318 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:58,318 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:58,319 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:58,319 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:58,319 - INFO - Found 6 episodes in this month
+2025-10-20 11:42:59,323 - INFO - Processing 2016-08
+2025-10-20 11:42:59,324 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/08
+2025-10-20 11:42:59,421 - INFO - Found 2 tables on page
+2025-10-20 11:42:59,422 - INFO - Table 0: 7 rows
+2025-10-20 11:42:59,422 - INFO - Table 1: 8 rows
+2025-10-20 11:42:59,422 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:42:59,423 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:59,424 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:59,424 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:59,424 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:42:59,425 - INFO - Found 4 episodes in this month
+2025-10-20 11:43:00,430 - INFO - Processing 2016-09
+2025-10-20 11:43:00,430 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/09
+2025-10-20 11:43:00,528 - INFO - Found 2 tables on page
+2025-10-20 11:43:00,528 - INFO - Table 0: 7 rows
+2025-10-20 11:43:00,528 - INFO - Table 1: 10 rows
+2025-10-20 11:43:00,529 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:43:00,529 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:00,530 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:00,530 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:00,531 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:00,531 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:00,531 - INFO - Found 5 episodes in this month
+2025-10-20 11:43:01,540 - INFO - Processing 2016-10
+2025-10-20 11:43:01,540 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/10
+2025-10-20 11:43:01,631 - INFO - Found 2 tables on page
+2025-10-20 11:43:01,631 - INFO - Table 0: 8 rows
+2025-10-20 11:43:01,632 - INFO - Table 1: 6 rows
+2025-10-20 11:43:01,632 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:43:01,633 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:01,633 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:01,633 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:01,633 - INFO - Found 3 episodes in this month
+2025-10-20 11:43:02,640 - INFO - Processing 2016-11
+2025-10-20 11:43:02,642 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/11
+2025-10-20 11:43:02,762 - INFO - Found 2 tables on page
+2025-10-20 11:43:02,762 - INFO - Table 0: 7 rows
+2025-10-20 11:43:02,763 - INFO - Table 1: 8 rows
+2025-10-20 11:43:02,763 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:43:02,764 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:02,764 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:02,765 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:02,765 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:02,765 - INFO - Found 4 episodes in this month
+2025-10-20 11:43:03,773 - INFO - Processing 2016-12
+2025-10-20 11:43:03,775 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/12
+2025-10-20 11:43:03,862 - INFO - Found 2 tables on page
+2025-10-20 11:43:03,862 - INFO - Table 0: 7 rows
+2025-10-20 11:43:03,863 - INFO - Table 1: 8 rows
+2025-10-20 11:43:03,863 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:43:03,864 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:03,864 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:03,865 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:03,865 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:03,865 - INFO - Found 4 episodes in this month
+2025-10-20 11:43:04,874 - INFO - Processing 2017-01
+2025-10-20 11:43:04,875 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/01
+2025-10-20 11:43:04,972 - INFO - Found 2 tables on page
+2025-10-20 11:43:04,972 - INFO - Table 0: 8 rows
+2025-10-20 11:43:04,973 - INFO - Table 1: 10 rows
+2025-10-20 11:43:04,974 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:43:04,974 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:04,975 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:04,975 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:04,976 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:04,976 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:04,976 - INFO - Found 5 episodes in this month
+2025-10-20 11:43:05,981 - INFO - Processing 2017-02
+2025-10-20 11:43:05,982 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/02
+2025-10-20 11:43:06,081 - INFO - Found 2 tables on page
+2025-10-20 11:43:06,081 - INFO - Table 0: 7 rows
+2025-10-20 11:43:06,081 - INFO - Table 1: 6 rows
+2025-10-20 11:43:06,082 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:43:06,082 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:06,083 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:06,083 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:06,083 - INFO - Found 3 episodes in this month
+2025-10-20 11:43:07,091 - INFO - Processing 2017-03
+2025-10-20 11:43:07,092 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/03
+2025-10-20 11:43:07,189 - INFO - Found 2 tables on page
+2025-10-20 11:43:07,189 - INFO - Table 0: 7 rows
+2025-10-20 11:43:07,189 - INFO - Table 1: 10 rows
+2025-10-20 11:43:07,190 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:43:07,191 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:07,191 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:07,192 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:07,192 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:07,193 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:07,193 - INFO - Found 5 episodes in this month
+2025-10-20 11:43:08,197 - INFO - Processing 2017-04
+2025-10-20 11:43:08,197 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/04
+2025-10-20 11:43:08,285 - INFO - Found 2 tables on page
+2025-10-20 11:43:08,285 - INFO - Table 0: 8 rows
+2025-10-20 11:43:08,285 - INFO - Table 1: 4 rows
+2025-10-20 11:43:08,285 - INFO - Table 1 contains 2 episode rows
+2025-10-20 11:43:08,286 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:08,286 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:08,286 - INFO - Found 2 episodes in this month
+2025-10-20 11:43:09,292 - INFO - Processing 2017-05
+2025-10-20 11:43:09,292 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/05
+2025-10-20 11:43:09,383 - INFO - Found 2 tables on page
+2025-10-20 11:43:09,383 - INFO - Table 0: 7 rows
+2025-10-20 11:43:09,383 - INFO - Table 1: 10 rows
+2025-10-20 11:43:09,384 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:43:09,384 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:43:09,385 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:09,385 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:09,385 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:09,385 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:09,385 - INFO - Found 5 episodes in this month
+2025-10-20 11:43:10,387 - INFO - Processing 2017-06
+2025-10-20 11:43:10,388 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/06
+2025-10-20 11:43:10,483 - INFO - Found 2 tables on page
+2025-10-20 11:43:10,483 - INFO - Table 0: 7 rows
+2025-10-20 11:43:10,483 - INFO - Table 1: 8 rows
+2025-10-20 11:43:10,484 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:43:10,484 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:10,485 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:10,485 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:10,485 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:10,486 - INFO - Found 4 episodes in this month
+2025-10-20 11:43:11,493 - INFO - Processing 2017-07
+2025-10-20 11:43:11,493 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/07
+2025-10-20 11:43:11,586 - INFO - Found 2 tables on page
+2025-10-20 11:43:11,586 - INFO - Table 0: 8 rows
+2025-10-20 11:43:11,587 - INFO - Table 1: 8 rows
+2025-10-20 11:43:11,587 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:43:11,588 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:11,588 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:11,589 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:11,589 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:11,590 - INFO - Found 4 episodes in this month
+2025-10-20 11:43:12,595 - INFO - Processing 2017-08
+2025-10-20 11:43:12,595 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/08
+2025-10-20 11:43:12,692 - INFO - Found 2 tables on page
+2025-10-20 11:43:12,692 - INFO - Table 0: 7 rows
+2025-10-20 11:43:12,692 - INFO - Table 1: 8 rows
+2025-10-20 11:43:12,693 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:43:12,693 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:12,694 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:12,694 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:12,695 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:12,695 - INFO - Found 4 episodes in this month
+2025-10-20 11:43:13,700 - INFO - Processing 2017-09
+2025-10-20 11:43:13,700 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/09
+2025-10-20 11:43:13,795 - INFO - Found 2 tables on page
+2025-10-20 11:43:13,795 - INFO - Table 0: 7 rows
+2025-10-20 11:43:13,795 - INFO - Table 1: 8 rows
+2025-10-20 11:43:13,796 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:43:13,797 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:13,797 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:13,798 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:13,798 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:13,798 - INFO - Found 4 episodes in this month
+2025-10-20 11:43:14,803 - INFO - Processing 2017-10
+2025-10-20 11:43:14,803 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/10
+2025-10-20 11:43:14,892 - INFO - Found 2 tables on page
+2025-10-20 11:43:14,893 - INFO - Table 0: 8 rows
+2025-10-20 11:43:14,893 - INFO - Table 1: 6 rows
+2025-10-20 11:43:14,893 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:43:14,894 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:14,894 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:14,895 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:14,895 - INFO - Found 3 episodes in this month
+2025-10-20 11:43:15,900 - INFO - Processing 2017-11
+2025-10-20 11:43:15,900 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/11
+2025-10-20 11:43:15,989 - INFO - Found 2 tables on page
+2025-10-20 11:43:15,989 - INFO - Table 0: 7 rows
+2025-10-20 11:43:15,990 - INFO - Table 1: 6 rows
+2025-10-20 11:43:15,990 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:43:15,991 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:15,992 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:15,992 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:15,992 - INFO - Found 3 episodes in this month
+2025-10-20 11:43:16,997 - INFO - Processing 2017-12
+2025-10-20 11:43:16,998 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/12
+2025-10-20 11:43:17,085 - INFO - Found 2 tables on page
+2025-10-20 11:43:17,085 - INFO - Table 0: 8 rows
+2025-10-20 11:43:17,086 - INFO - Table 1: 6 rows
+2025-10-20 11:43:17,086 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:43:17,086 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:17,087 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:17,088 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:17,088 - INFO - Found 3 episodes in this month
+2025-10-20 11:43:18,093 - INFO - Processing 2018-01
+2025-10-20 11:43:18,093 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/01
+2025-10-20 11:43:18,199 - INFO - Found 2 tables on page
+2025-10-20 11:43:18,199 - INFO - Table 0: 7 rows
+2025-10-20 11:43:18,200 - INFO - Table 1: 8 rows
+2025-10-20 11:43:18,200 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:43:18,201 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:18,201 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:18,202 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:18,202 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:18,202 - INFO - Found 4 episodes in this month
+2025-10-20 11:43:19,209 - INFO - Processing 2018-02
+2025-10-20 11:43:19,210 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/02
+2025-10-20 11:43:19,304 - INFO - Found 2 tables on page
+2025-10-20 11:43:19,304 - INFO - Table 0: 7 rows
+2025-10-20 11:43:19,305 - INFO - Table 1: 8 rows
+2025-10-20 11:43:19,305 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:43:19,306 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:19,307 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:19,307 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:19,308 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:19,308 - INFO - Found 4 episodes in this month
+2025-10-20 11:43:20,313 - INFO - Processing 2018-03
+2025-10-20 11:43:20,313 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/03
+2025-10-20 11:43:20,410 - INFO - Found 2 tables on page
+2025-10-20 11:43:20,410 - INFO - Table 0: 7 rows
+2025-10-20 11:43:20,411 - INFO - Table 1: 8 rows
+2025-10-20 11:43:20,411 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:43:20,412 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:20,413 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:20,413 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:20,414 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:20,414 - INFO - Found 4 episodes in this month
+2025-10-20 11:43:21,419 - INFO - Processing 2018-04
+2025-10-20 11:43:21,420 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/04
+2025-10-20 11:43:21,513 - INFO - Found 2 tables on page
+2025-10-20 11:43:21,513 - INFO - Table 0: 8 rows
+2025-10-20 11:43:21,513 - INFO - Table 1: 4 rows
+2025-10-20 11:43:21,514 - INFO - Table 1 contains 2 episode rows
+2025-10-20 11:43:21,514 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:21,515 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:43:21,515 - INFO - Found 2 episodes in this month
+2025-10-20 11:43:22,519 - INFO - Processing 2018-05
+2025-10-20 11:43:22,520 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/05
+2025-10-20 11:43:22,643 - INFO - Found 2 tables on page
+2025-10-20 11:43:22,643 - INFO - Table 0: 7 rows
+2025-10-20 11:43:22,644 - INFO - Table 1: 12 rows
+2025-10-20 11:43:22,644 - INFO - Table 1 contains 6 episode rows
+2025-10-20 11:43:22,645 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:43:22,645 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:43:22,646 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:43:22,646 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:43:22,647 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:43:22,647 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:43:22,647 - INFO - Found 6 episodes in this month
+2025-10-20 11:43:23,652 - INFO - Processing 2021-05
+2025-10-20 11:43:23,652 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2021/05
+2025-10-20 11:43:23,741 - INFO - Found 2 tables on page
+2025-10-20 11:43:23,741 - INFO - Table 0: 8 rows
+2025-10-20 11:43:23,741 - INFO - Table 1: 2 rows
+2025-10-20 11:43:23,741 - INFO - Table 1 contains 1 episode rows
+2025-10-20 11:43:23,741 - INFO - Successfully parsed: seincast@gmail.com
+2025-10-20 11:43:23,741 - INFO - Found 1 episodes in this month
+2025-10-20 11:43:24,747 - INFO - Processing 2021-08
+2025-10-20 11:43:24,747 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2021/08
+2025-10-20 11:43:24,827 - INFO - Found 2 tables on page
+2025-10-20 11:43:24,827 - INFO - Table 0: 8 rows
+2025-10-20 11:43:24,827 - INFO - Table 1: 2 rows
+2025-10-20 11:43:24,827 - INFO - Table 1 contains 1 episode rows
+2025-10-20 11:43:24,827 - INFO - Successfully parsed: Seincast - Jonathan Wolff
+2025-10-20 11:43:24,827 - INFO - Found 1 episodes in this month
+2025-10-20 11:43:25,835 - INFO - Saved episodes data to seincast_episodes/episodes_data.json
+2025-10-20 11:43:25,836 - INFO - Starting download of 200 episodes...
+2025-10-20 11:43:25,836 - INFO - Progress: 1/200
+2025-10-20 11:43:25,836 - INFO - Downloading: Seincast 004 - The Robbery
+2025-10-20 11:43:28,853 - INFO - Downloaded: Seincast_004_Seincast_004_The_Robbery.mp3
+2025-10-20 11:43:30,858 - INFO - Progress: 2/200
+2025-10-20 11:43:30,859 - INFO - Downloading: Twitter
+2025-10-20 11:43:33,503 - INFO - Downloaded: Twitter.mp3
+2025-10-20 11:43:35,509 - INFO - Progress: 3/200
+2025-10-20 11:43:35,510 - INFO - Already exists: Twitter.mp3
+2025-10-20 11:43:37,514 - INFO - Progress: 4/200
+2025-10-20 11:43:37,514 - INFO - Already exists: Twitter.mp3
+2025-10-20 11:43:39,519 - INFO - Progress: 5/200
+2025-10-20 11:43:39,520 - INFO - Already exists: Twitter.mp3
+2025-10-20 11:43:41,524 - INFO - Progress: 6/200
+2025-10-20 11:43:41,525 - INFO - Downloading: here to subscribe in iTunes
+2025-10-20 11:43:46,014 - INFO - Downloaded: here_to_subscribe_in_iTunes.mp3
+2025-10-20 11:43:48,015 - INFO - Progress: 7/200
+2025-10-20 11:43:48,015 - INFO - Already exists: here_to_subscribe_in_iTunes.mp3
+2025-10-20 11:43:50,021 - INFO - Progress: 8/200
+2025-10-20 11:43:50,021 - INFO - Downloading: here to subscribe via iTunes
+2025-10-20 11:46:10,491 - INFO - Starting Seincast downloader...
+2025-10-20 11:46:10,491 - INFO - Fetching available months from main page...
+2025-10-20 11:46:11,217 - INFO - Found 49 archive months
+2025-10-20 11:46:11,217 - INFO - Processing 2014-07
+2025-10-20 11:46:11,217 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/07
+2025-10-20 11:46:11,293 - INFO - Found 2 tables on page
+2025-10-20 11:46:11,293 - INFO - Table 0: 7 rows
+2025-10-20 11:46:11,294 - INFO - Table 1: 10 rows
+2025-10-20 11:46:11,294 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:11,296 - INFO - Successfully parsed: Seincast 004 - The Robbery
+2025-10-20 11:46:11,296 - INFO - Successfully parsed: Twitter
+2025-10-20 11:46:11,297 - INFO - Successfully parsed: Twitter
+2025-10-20 11:46:11,297 - INFO - Successfully parsed: Twitter
+2025-10-20 11:46:11,297 - INFO - Successfully parsed: Twitter
+2025-10-20 11:46:11,297 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:12,303 - INFO - Processing 2014-08
+2025-10-20 11:46:12,304 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/08
+2025-10-20 11:46:12,391 - INFO - Found 2 tables on page
+2025-10-20 11:46:12,391 - INFO - Table 0: 8 rows
+2025-10-20 11:46:12,392 - INFO - Table 1: 10 rows
+2025-10-20 11:46:12,392 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:12,392 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:46:12,392 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:46:12,392 - INFO - Successfully parsed: here to subscribe via iTunes
+2025-10-20 11:46:12,392 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:46:12,393 - INFO - Successfully parsed: iTunes
+2025-10-20 11:46:12,393 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:13,396 - INFO - Processing 2014-09
+2025-10-20 11:46:13,397 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/09
+2025-10-20 11:46:13,486 - INFO - Found 2 tables on page
+2025-10-20 11:46:13,486 - INFO - Table 0: 7 rows
+2025-10-20 11:46:13,486 - INFO - Table 1: 8 rows
+2025-10-20 11:46:13,487 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:46:13,487 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:46:13,488 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:46:13,488 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:46:13,488 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:46:13,488 - INFO - Found 4 episodes in this month
+2025-10-20 11:46:14,493 - INFO - Processing 2014-10
+2025-10-20 11:46:14,494 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/10
+2025-10-20 11:46:14,576 - INFO - Found 2 tables on page
+2025-10-20 11:46:14,576 - INFO - Table 0: 7 rows
+2025-10-20 11:46:14,576 - INFO - Table 1: 10 rows
+2025-10-20 11:46:14,576 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:14,577 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:46:14,577 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:46:14,577 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:46:14,577 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:46:14,577 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:46:14,577 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:15,582 - INFO - Processing 2014-11
+2025-10-20 11:46:15,583 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/11
+2025-10-20 11:46:15,667 - INFO - Found 2 tables on page
+2025-10-20 11:46:15,667 - INFO - Table 0: 8 rows
+2025-10-20 11:46:15,667 - INFO - Table 1: 8 rows
+2025-10-20 11:46:15,667 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:46:15,668 - INFO - Successfully parsed: @seincast
+2025-10-20 11:46:15,668 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:46:15,668 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:46:15,668 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:46:15,668 - INFO - Found 4 episodes in this month
+2025-10-20 11:46:16,673 - INFO - Processing 2014-12
+2025-10-20 11:46:16,674 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/12
+2025-10-20 11:46:16,760 - INFO - Found 2 tables on page
+2025-10-20 11:46:16,760 - INFO - Table 0: 7 rows
+2025-10-20 11:46:16,760 - INFO - Table 1: 10 rows
+2025-10-20 11:46:16,760 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:16,761 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:46:16,761 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:46:16,761 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:46:16,761 - INFO - Successfully parsed: Pinterest
+2025-10-20 11:46:16,762 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:46:16,762 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:17,766 - INFO - Processing 2015-01
+2025-10-20 11:46:17,767 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/01
+2025-10-20 11:46:17,864 - INFO - Found 2 tables on page
+2025-10-20 11:46:17,864 - INFO - Table 0: 7 rows
+2025-10-20 11:46:17,865 - INFO - Table 1: 10 rows
+2025-10-20 11:46:17,865 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:17,865 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:17,866 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:17,866 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:17,866 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:46:17,866 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:46:17,867 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:18,872 - INFO - Processing 2015-02
+2025-10-20 11:46:18,873 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/02
+2025-10-20 11:46:19,086 - INFO - Found 2 tables on page
+2025-10-20 11:46:19,086 - INFO - Table 0: 7 rows
+2025-10-20 11:46:19,087 - INFO - Table 1: 10 rows
+2025-10-20 11:46:19,087 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:19,087 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:19,088 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:19,088 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:19,088 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:19,088 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:19,088 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:20,094 - INFO - Processing 2015-03
+2025-10-20 11:46:20,095 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/03
+2025-10-20 11:46:20,270 - INFO - Found 2 tables on page
+2025-10-20 11:46:20,270 - INFO - Table 0: 8 rows
+2025-10-20 11:46:20,270 - INFO - Table 1: 8 rows
+2025-10-20 11:46:20,270 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:46:20,271 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:20,271 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:20,271 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:20,272 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:20,272 - INFO - Found 4 episodes in this month
+2025-10-20 11:46:21,277 - INFO - Processing 2015-04
+2025-10-20 11:46:21,278 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/04
+2025-10-20 11:46:21,388 - INFO - Found 2 tables on page
+2025-10-20 11:46:21,389 - INFO - Table 0: 7 rows
+2025-10-20 11:46:21,389 - INFO - Table 1: 14 rows
+2025-10-20 11:46:21,389 - INFO - Table 1 contains 7 episode rows
+2025-10-20 11:46:21,389 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:21,390 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:21,390 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:21,390 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:21,391 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:21,391 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:21,391 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:21,391 - INFO - Found 7 episodes in this month
+2025-10-20 11:46:22,397 - INFO - Processing 2015-05
+2025-10-20 11:46:22,398 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/05
+2025-10-20 11:46:22,476 - INFO - Found 2 tables on page
+2025-10-20 11:46:22,476 - INFO - Table 0: 8 rows
+2025-10-20 11:46:22,476 - INFO - Table 1: 8 rows
+2025-10-20 11:46:22,477 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:46:22,477 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:22,477 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:22,477 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:22,477 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:22,477 - INFO - Found 4 episodes in this month
+2025-10-20 11:46:23,483 - INFO - Processing 2015-06
+2025-10-20 11:46:23,483 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/06
+2025-10-20 11:46:23,576 - INFO - Found 2 tables on page
+2025-10-20 11:46:23,576 - INFO - Table 0: 7 rows
+2025-10-20 11:46:23,576 - INFO - Table 1: 8 rows
+2025-10-20 11:46:23,576 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:46:23,577 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:23,577 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:23,577 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:23,578 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:23,578 - INFO - Found 4 episodes in this month
+2025-10-20 11:46:24,583 - INFO - Processing 2015-07
+2025-10-20 11:46:24,584 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/07
+2025-10-20 11:46:24,680 - INFO - Found 2 tables on page
+2025-10-20 11:46:24,680 - INFO - Table 0: 7 rows
+2025-10-20 11:46:24,681 - INFO - Table 1: 10 rows
+2025-10-20 11:46:24,681 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:24,681 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:24,682 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:24,682 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:24,682 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:24,682 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:24,682 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:25,688 - INFO - Processing 2015-08
+2025-10-20 11:46:25,689 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/08
+2025-10-20 11:46:25,780 - INFO - Found 2 tables on page
+2025-10-20 11:46:25,780 - INFO - Table 0: 8 rows
+2025-10-20 11:46:25,781 - INFO - Table 1: 10 rows
+2025-10-20 11:46:25,781 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:25,782 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:25,782 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:25,782 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:25,783 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:25,783 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:25,783 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:26,788 - INFO - Processing 2015-09
+2025-10-20 11:46:26,789 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/09
+2025-10-20 11:46:26,885 - INFO - Found 2 tables on page
+2025-10-20 11:46:26,885 - INFO - Table 0: 7 rows
+2025-10-20 11:46:26,885 - INFO - Table 1: 6 rows
+2025-10-20 11:46:26,885 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:46:26,886 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:26,886 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:26,887 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:46:26,887 - INFO - Found 3 episodes in this month
+2025-10-20 11:46:27,892 - INFO - Processing 2015-10
+2025-10-20 11:46:27,893 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/10
+2025-10-20 11:46:27,995 - INFO - Found 2 tables on page
+2025-10-20 11:46:27,995 - INFO - Table 0: 7 rows
+2025-10-20 11:46:27,996 - INFO - Table 1: 10 rows
+2025-10-20 11:46:27,996 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:27,997 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:27,997 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:27,997 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:27,998 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:27,998 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:27,998 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:29,004 - INFO - Processing 2015-11
+2025-10-20 11:46:29,004 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/11
+2025-10-20 11:46:29,105 - INFO - Found 2 tables on page
+2025-10-20 11:46:29,105 - INFO - Table 0: 8 rows
+2025-10-20 11:46:29,105 - INFO - Table 1: 8 rows
+2025-10-20 11:46:29,106 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:46:29,106 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:29,107 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:29,107 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:29,107 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:29,107 - INFO - Found 4 episodes in this month
+2025-10-20 11:46:30,113 - INFO - Processing 2015-12
+2025-10-20 11:46:30,113 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/12
+2025-10-20 11:46:30,236 - INFO - Found 2 tables on page
+2025-10-20 11:46:30,236 - INFO - Table 0: 7 rows
+2025-10-20 11:46:30,236 - INFO - Table 1: 10 rows
+2025-10-20 11:46:30,237 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:30,237 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:30,238 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:30,238 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:30,238 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:30,239 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:30,239 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:31,244 - INFO - Processing 2016-01
+2025-10-20 11:46:31,245 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/01
+2025-10-20 11:46:31,420 - INFO - Found 2 tables on page
+2025-10-20 11:46:31,420 - INFO - Table 0: 8 rows
+2025-10-20 11:46:31,421 - INFO - Table 1: 10 rows
+2025-10-20 11:46:31,421 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:31,422 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:31,422 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:31,423 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:31,423 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:31,424 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:31,424 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:32,429 - INFO - Processing 2016-02
+2025-10-20 11:46:32,429 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/02
+2025-10-20 11:46:32,531 - INFO - Found 2 tables on page
+2025-10-20 11:46:32,531 - INFO - Table 0: 7 rows
+2025-10-20 11:46:32,532 - INFO - Table 1: 8 rows
+2025-10-20 11:46:32,532 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:46:32,533 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:32,533 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:32,533 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:32,534 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:32,534 - INFO - Found 4 episodes in this month
+2025-10-20 11:46:33,539 - INFO - Processing 2016-03
+2025-10-20 11:46:33,540 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/03
+2025-10-20 11:46:33,627 - INFO - Found 2 tables on page
+2025-10-20 11:46:33,627 - INFO - Table 0: 7 rows
+2025-10-20 11:46:33,627 - INFO - Table 1: 4 rows
+2025-10-20 11:46:33,627 - INFO - Table 1 contains 2 episode rows
+2025-10-20 11:46:33,627 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:33,628 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:33,628 - INFO - Found 2 episodes in this month
+2025-10-20 11:46:34,633 - INFO - Processing 2016-04
+2025-10-20 11:46:34,634 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/04
+2025-10-20 11:46:34,726 - INFO - Found 2 tables on page
+2025-10-20 11:46:34,726 - INFO - Table 0: 7 rows
+2025-10-20 11:46:34,727 - INFO - Table 1: 8 rows
+2025-10-20 11:46:34,727 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:46:34,728 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:34,728 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:34,728 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:34,729 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:34,729 - INFO - Found 4 episodes in this month
+2025-10-20 11:46:35,734 - INFO - Processing 2016-05
+2025-10-20 11:46:35,735 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/05
+2025-10-20 11:46:35,836 - INFO - Found 2 tables on page
+2025-10-20 11:46:35,836 - INFO - Table 0: 8 rows
+2025-10-20 11:46:35,837 - INFO - Table 1: 6 rows
+2025-10-20 11:46:35,837 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:46:35,837 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:35,838 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:35,838 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:35,838 - INFO - Found 3 episodes in this month
+2025-10-20 11:46:36,844 - INFO - Processing 2016-06
+2025-10-20 11:46:36,845 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/06
+2025-10-20 11:46:36,940 - INFO - Found 2 tables on page
+2025-10-20 11:46:36,940 - INFO - Table 0: 7 rows
+2025-10-20 11:46:36,941 - INFO - Table 1: 10 rows
+2025-10-20 11:46:36,941 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:36,942 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:36,942 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:36,943 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:36,943 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:36,944 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:36,944 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:37,950 - INFO - Processing 2016-07
+2025-10-20 11:46:37,951 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/07
+2025-10-20 11:46:38,047 - INFO - Found 2 tables on page
+2025-10-20 11:46:38,047 - INFO - Table 0: 8 rows
+2025-10-20 11:46:38,047 - INFO - Table 1: 12 rows
+2025-10-20 11:46:38,048 - INFO - Table 1 contains 6 episode rows
+2025-10-20 11:46:38,048 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:38,049 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:38,049 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:38,049 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:38,050 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:38,050 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:38,050 - INFO - Found 6 episodes in this month
+2025-10-20 11:46:39,055 - INFO - Processing 2016-08
+2025-10-20 11:46:39,056 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/08
+2025-10-20 11:46:39,167 - INFO - Found 2 tables on page
+2025-10-20 11:46:39,167 - INFO - Table 0: 7 rows
+2025-10-20 11:46:39,168 - INFO - Table 1: 8 rows
+2025-10-20 11:46:39,168 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:46:39,169 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:39,169 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:39,170 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:39,170 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:39,170 - INFO - Found 4 episodes in this month
+2025-10-20 11:46:40,175 - INFO - Processing 2016-09
+2025-10-20 11:46:40,176 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/09
+2025-10-20 11:46:40,273 - INFO - Found 2 tables on page
+2025-10-20 11:46:40,273 - INFO - Table 0: 7 rows
+2025-10-20 11:46:40,274 - INFO - Table 1: 10 rows
+2025-10-20 11:46:40,274 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:40,274 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:40,275 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:40,275 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:40,276 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:40,276 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:40,276 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:41,282 - INFO - Processing 2016-10
+2025-10-20 11:46:41,282 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/10
+2025-10-20 11:46:41,381 - INFO - Found 2 tables on page
+2025-10-20 11:46:41,381 - INFO - Table 0: 8 rows
+2025-10-20 11:46:41,382 - INFO - Table 1: 6 rows
+2025-10-20 11:46:41,382 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:46:41,382 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:41,383 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:41,383 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:41,383 - INFO - Found 3 episodes in this month
+2025-10-20 11:46:42,388 - INFO - Processing 2016-11
+2025-10-20 11:46:42,389 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/11
+2025-10-20 11:46:42,505 - INFO - Found 2 tables on page
+2025-10-20 11:46:42,505 - INFO - Table 0: 7 rows
+2025-10-20 11:46:42,506 - INFO - Table 1: 8 rows
+2025-10-20 11:46:42,506 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:46:42,507 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:42,507 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:42,507 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:42,508 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:42,508 - INFO - Found 4 episodes in this month
+2025-10-20 11:46:43,513 - INFO - Processing 2016-12
+2025-10-20 11:46:43,514 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/12
+2025-10-20 11:46:43,610 - INFO - Found 2 tables on page
+2025-10-20 11:46:43,611 - INFO - Table 0: 7 rows
+2025-10-20 11:46:43,611 - INFO - Table 1: 8 rows
+2025-10-20 11:46:43,611 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:46:43,612 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:43,612 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:43,613 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:43,613 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:43,613 - INFO - Found 4 episodes in this month
+2025-10-20 11:46:44,619 - INFO - Processing 2017-01
+2025-10-20 11:46:44,619 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/01
+2025-10-20 11:46:44,715 - INFO - Found 2 tables on page
+2025-10-20 11:46:44,716 - INFO - Table 0: 8 rows
+2025-10-20 11:46:44,716 - INFO - Table 1: 10 rows
+2025-10-20 11:46:44,717 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:44,717 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:44,718 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:44,718 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:44,719 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:44,719 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:44,719 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:45,725 - INFO - Processing 2017-02
+2025-10-20 11:46:45,725 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/02
+2025-10-20 11:46:45,824 - INFO - Found 2 tables on page
+2025-10-20 11:46:45,824 - INFO - Table 0: 7 rows
+2025-10-20 11:46:45,824 - INFO - Table 1: 6 rows
+2025-10-20 11:46:45,825 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:46:45,826 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:45,826 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:45,827 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:45,827 - INFO - Found 3 episodes in this month
+2025-10-20 11:46:46,832 - INFO - Processing 2017-03
+2025-10-20 11:46:46,833 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/03
+2025-10-20 11:46:46,930 - INFO - Found 2 tables on page
+2025-10-20 11:46:46,930 - INFO - Table 0: 7 rows
+2025-10-20 11:46:46,930 - INFO - Table 1: 10 rows
+2025-10-20 11:46:46,931 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:46:46,931 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:46,931 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:46,932 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:46,932 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:46,933 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:46,933 - INFO - Found 5 episodes in this month
+2025-10-20 11:46:47,938 - INFO - Processing 2017-04
+2025-10-20 11:46:47,939 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/04
+2025-10-20 11:46:48,033 - INFO - Found 2 tables on page
+2025-10-20 11:46:48,033 - INFO - Table 0: 8 rows
+2025-10-20 11:46:48,033 - INFO - Table 1: 4 rows
+2025-10-20 11:46:48,033 - INFO - Table 1 contains 2 episode rows
+2025-10-20 11:46:48,034 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:48,034 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:46:48,034 - INFO - Found 2 episodes in this month
+2025-10-20 11:48:53,055 - INFO - Starting Seincast downloader in DRY RUN mode...
+2025-10-20 11:48:53,055 - INFO - Fetching available months from main page...
+2025-10-20 11:48:53,797 - INFO - Found 49 archive months
+2025-10-20 11:48:53,797 - INFO - Processing 2014-07
+2025-10-20 11:48:53,797 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/07
+2025-10-20 11:48:53,872 - INFO - Found 2 tables on page
+2025-10-20 11:48:53,872 - INFO - Table 0: 7 rows
+2025-10-20 11:48:53,872 - INFO - Table 1: 10 rows
+2025-10-20 11:48:53,872 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:48:53,874 - INFO - Successfully parsed: Seincast 004 - The Robbery
+2025-10-20 11:48:53,875 - INFO - Successfully parsed: Twitter
+2025-10-20 11:48:53,875 - INFO - Successfully parsed: Twitter
+2025-10-20 11:48:53,875 - INFO - Successfully parsed: Twitter
+2025-10-20 11:48:53,875 - INFO - Successfully parsed: Twitter
+2025-10-20 11:48:53,875 - INFO - Found 5 episodes in this month
+2025-10-20 11:48:54,880 - INFO - Processing 2014-08
+2025-10-20 11:48:54,881 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/08
+2025-10-20 11:48:54,987 - INFO - Found 2 tables on page
+2025-10-20 11:48:54,988 - INFO - Table 0: 8 rows
+2025-10-20 11:48:54,988 - INFO - Table 1: 10 rows
+2025-10-20 11:48:54,988 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:48:54,988 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:48:54,989 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:48:54,989 - INFO - Successfully parsed: here to subscribe via iTunes
+2025-10-20 11:48:54,989 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:48:54,989 - INFO - Successfully parsed: iTunes
+2025-10-20 11:48:54,989 - INFO - Found 5 episodes in this month
+2025-10-20 11:48:55,991 - INFO - Processing 2014-09
+2025-10-20 11:48:55,991 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/09
+2025-10-20 11:48:56,075 - INFO - Found 2 tables on page
+2025-10-20 11:48:56,075 - INFO - Table 0: 7 rows
+2025-10-20 11:48:56,075 - INFO - Table 1: 8 rows
+2025-10-20 11:48:56,075 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:48:56,076 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:48:56,076 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:48:56,076 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:48:56,076 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:48:56,076 - INFO - Found 4 episodes in this month
+2025-10-20 11:48:57,082 - INFO - Processing 2014-10
+2025-10-20 11:48:57,082 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/10
+2025-10-20 11:48:57,177 - INFO - Found 2 tables on page
+2025-10-20 11:48:57,177 - INFO - Table 0: 7 rows
+2025-10-20 11:48:57,177 - INFO - Table 1: 10 rows
+2025-10-20 11:48:57,177 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:48:57,178 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:48:57,178 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:48:57,178 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:48:57,178 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:48:57,179 - INFO - Successfully parsed: here to subscribe in iTunes
+2025-10-20 11:48:57,179 - INFO - Found 5 episodes in this month
+2025-10-20 11:48:58,184 - INFO - Processing 2014-11
+2025-10-20 11:48:58,184 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/11
+2025-10-20 11:48:58,270 - INFO - Found 2 tables on page
+2025-10-20 11:48:58,270 - INFO - Table 0: 8 rows
+2025-10-20 11:48:58,271 - INFO - Table 1: 8 rows
+2025-10-20 11:48:58,271 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:48:58,271 - INFO - Successfully parsed: @seincast
+2025-10-20 11:48:58,272 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:48:58,272 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:48:58,272 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:48:58,272 - INFO - Found 4 episodes in this month
+2025-10-20 11:48:59,279 - INFO - Processing 2014-12
+2025-10-20 11:48:59,280 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/12
+2025-10-20 11:48:59,376 - INFO - Found 2 tables on page
+2025-10-20 11:48:59,376 - INFO - Table 0: 7 rows
+2025-10-20 11:48:59,377 - INFO - Table 1: 10 rows
+2025-10-20 11:48:59,377 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:48:59,378 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:48:59,378 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:48:59,378 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:48:59,379 - INFO - Successfully parsed: Pinterest
+2025-10-20 11:48:59,379 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:48:59,379 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:00,385 - INFO - Processing 2015-01
+2025-10-20 11:49:00,386 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/01
+2025-10-20 11:49:00,471 - INFO - Found 2 tables on page
+2025-10-20 11:49:00,471 - INFO - Table 0: 7 rows
+2025-10-20 11:49:00,472 - INFO - Table 1: 10 rows
+2025-10-20 11:49:00,472 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:49:00,472 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:00,473 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:00,473 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:00,473 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:49:00,474 - INFO - Successfully parsed: Subscribe in iTunes
+2025-10-20 11:49:00,474 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:01,480 - INFO - Processing 2015-02
+2025-10-20 11:49:01,480 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/02
+2025-10-20 11:49:01,583 - INFO - Found 2 tables on page
+2025-10-20 11:49:01,583 - INFO - Table 0: 7 rows
+2025-10-20 11:49:01,583 - INFO - Table 1: 10 rows
+2025-10-20 11:49:01,584 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:49:01,584 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:01,584 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:01,585 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:01,585 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:01,585 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:01,586 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:02,591 - INFO - Processing 2015-03
+2025-10-20 11:49:02,592 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/03
+2025-10-20 11:49:02,691 - INFO - Found 2 tables on page
+2025-10-20 11:49:02,691 - INFO - Table 0: 8 rows
+2025-10-20 11:49:02,692 - INFO - Table 1: 8 rows
+2025-10-20 11:49:02,692 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:02,692 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:02,692 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:02,692 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:02,693 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:02,693 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:03,698 - INFO - Processing 2015-04
+2025-10-20 11:49:03,699 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/04
+2025-10-20 11:49:03,811 - INFO - Found 2 tables on page
+2025-10-20 11:49:03,811 - INFO - Table 0: 7 rows
+2025-10-20 11:49:03,811 - INFO - Table 1: 14 rows
+2025-10-20 11:49:03,812 - INFO - Table 1 contains 7 episode rows
+2025-10-20 11:49:03,812 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:03,812 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:03,812 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:03,813 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:03,813 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:03,813 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:03,813 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:03,813 - INFO - Found 7 episodes in this month
+2025-10-20 11:49:04,819 - INFO - Processing 2015-05
+2025-10-20 11:49:04,819 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/05
+2025-10-20 11:49:04,928 - INFO - Found 2 tables on page
+2025-10-20 11:49:04,929 - INFO - Table 0: 8 rows
+2025-10-20 11:49:04,929 - INFO - Table 1: 8 rows
+2025-10-20 11:49:04,929 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:04,929 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:04,930 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:04,930 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:04,930 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:04,930 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:05,933 - INFO - Processing 2015-06
+2025-10-20 11:49:05,933 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/06
+2025-10-20 11:49:06,031 - INFO - Found 2 tables on page
+2025-10-20 11:49:06,031 - INFO - Table 0: 7 rows
+2025-10-20 11:49:06,031 - INFO - Table 1: 8 rows
+2025-10-20 11:49:06,031 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:06,032 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:06,032 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:06,032 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:06,032 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:06,032 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:07,038 - INFO - Processing 2015-07
+2025-10-20 11:49:07,038 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/07
+2025-10-20 11:49:07,136 - INFO - Found 2 tables on page
+2025-10-20 11:49:07,136 - INFO - Table 0: 7 rows
+2025-10-20 11:49:07,136 - INFO - Table 1: 10 rows
+2025-10-20 11:49:07,136 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:49:07,137 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:07,137 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:07,137 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:07,137 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:07,137 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:07,137 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:08,144 - INFO - Processing 2015-08
+2025-10-20 11:49:08,144 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/08
+2025-10-20 11:49:08,252 - INFO - Found 2 tables on page
+2025-10-20 11:49:08,252 - INFO - Table 0: 8 rows
+2025-10-20 11:49:08,252 - INFO - Table 1: 10 rows
+2025-10-20 11:49:08,252 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:49:08,253 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:08,253 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:08,253 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:08,254 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:08,254 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:08,254 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:09,260 - INFO - Processing 2015-09
+2025-10-20 11:49:09,260 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/09
+2025-10-20 11:49:09,360 - INFO - Found 2 tables on page
+2025-10-20 11:49:09,360 - INFO - Table 0: 7 rows
+2025-10-20 11:49:09,360 - INFO - Table 1: 6 rows
+2025-10-20 11:49:09,360 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:49:09,360 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:09,361 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:09,361 - INFO - Successfully parsed: seincast.libsyn.com
+2025-10-20 11:49:09,361 - INFO - Found 3 episodes in this month
+2025-10-20 11:49:10,367 - INFO - Processing 2015-10
+2025-10-20 11:49:10,367 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/10
+2025-10-20 11:49:10,484 - INFO - Found 2 tables on page
+2025-10-20 11:49:10,484 - INFO - Table 0: 7 rows
+2025-10-20 11:49:10,484 - INFO - Table 1: 10 rows
+2025-10-20 11:49:10,484 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:49:10,485 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:10,485 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:10,485 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:10,485 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:10,486 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:10,486 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:11,492 - INFO - Processing 2015-11
+2025-10-20 11:49:11,492 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/11
+2025-10-20 11:49:11,600 - INFO - Found 2 tables on page
+2025-10-20 11:49:11,600 - INFO - Table 0: 8 rows
+2025-10-20 11:49:11,600 - INFO - Table 1: 8 rows
+2025-10-20 11:49:11,600 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:11,601 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:11,601 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:11,601 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:11,602 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:11,602 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:12,608 - INFO - Processing 2015-12
+2025-10-20 11:49:12,608 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/12
+2025-10-20 11:49:12,737 - INFO - Found 2 tables on page
+2025-10-20 11:49:12,737 - INFO - Table 0: 7 rows
+2025-10-20 11:49:12,738 - INFO - Table 1: 10 rows
+2025-10-20 11:49:12,738 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:49:12,739 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:12,739 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:12,739 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:12,740 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:12,740 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:12,740 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:13,746 - INFO - Processing 2016-01
+2025-10-20 11:49:13,746 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/01
+2025-10-20 11:49:13,860 - INFO - Found 2 tables on page
+2025-10-20 11:49:13,860 - INFO - Table 0: 8 rows
+2025-10-20 11:49:13,860 - INFO - Table 1: 10 rows
+2025-10-20 11:49:13,861 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:49:13,861 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:13,862 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:13,862 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:13,862 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:13,863 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:13,863 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:14,867 - INFO - Processing 2016-02
+2025-10-20 11:49:14,867 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/02
+2025-10-20 11:49:14,967 - INFO - Found 2 tables on page
+2025-10-20 11:49:14,967 - INFO - Table 0: 7 rows
+2025-10-20 11:49:14,968 - INFO - Table 1: 8 rows
+2025-10-20 11:49:14,968 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:14,968 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:14,969 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:14,969 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:14,969 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:14,969 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:15,974 - INFO - Processing 2016-03
+2025-10-20 11:49:15,975 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/03
+2025-10-20 11:49:16,074 - INFO - Found 2 tables on page
+2025-10-20 11:49:16,075 - INFO - Table 0: 7 rows
+2025-10-20 11:49:16,075 - INFO - Table 1: 4 rows
+2025-10-20 11:49:16,075 - INFO - Table 1 contains 2 episode rows
+2025-10-20 11:49:16,075 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:16,076 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:16,076 - INFO - Found 2 episodes in this month
+2025-10-20 11:49:17,077 - INFO - Processing 2016-04
+2025-10-20 11:49:17,078 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/04
+2025-10-20 11:49:17,189 - INFO - Found 2 tables on page
+2025-10-20 11:49:17,189 - INFO - Table 0: 7 rows
+2025-10-20 11:49:17,189 - INFO - Table 1: 8 rows
+2025-10-20 11:49:17,190 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:17,190 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:17,190 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:17,191 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:17,191 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:17,191 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:18,192 - INFO - Processing 2016-05
+2025-10-20 11:49:18,193 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/05
+2025-10-20 11:49:18,293 - INFO - Found 2 tables on page
+2025-10-20 11:49:18,293 - INFO - Table 0: 8 rows
+2025-10-20 11:49:18,294 - INFO - Table 1: 6 rows
+2025-10-20 11:49:18,294 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:49:18,294 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:18,294 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:18,295 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:18,295 - INFO - Found 3 episodes in this month
+2025-10-20 11:49:19,300 - INFO - Processing 2016-06
+2025-10-20 11:49:19,301 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/06
+2025-10-20 11:49:19,417 - INFO - Found 2 tables on page
+2025-10-20 11:49:19,418 - INFO - Table 0: 7 rows
+2025-10-20 11:49:19,418 - INFO - Table 1: 10 rows
+2025-10-20 11:49:19,419 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:49:19,419 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:19,420 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:19,420 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:19,421 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:19,421 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:19,421 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:20,427 - INFO - Processing 2016-07
+2025-10-20 11:49:20,429 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/07
+2025-10-20 11:49:20,754 - INFO - Found 2 tables on page
+2025-10-20 11:49:20,754 - INFO - Table 0: 8 rows
+2025-10-20 11:49:20,754 - INFO - Table 1: 12 rows
+2025-10-20 11:49:20,755 - INFO - Table 1 contains 6 episode rows
+2025-10-20 11:49:20,755 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:20,755 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:20,756 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:20,756 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:20,756 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:20,757 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:20,757 - INFO - Found 6 episodes in this month
+2025-10-20 11:49:21,764 - INFO - Processing 2016-08
+2025-10-20 11:49:21,764 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/08
+2025-10-20 11:49:21,878 - INFO - Found 2 tables on page
+2025-10-20 11:49:21,878 - INFO - Table 0: 7 rows
+2025-10-20 11:49:21,879 - INFO - Table 1: 8 rows
+2025-10-20 11:49:21,879 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:21,880 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:21,881 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:21,881 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:21,881 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:21,881 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:22,887 - INFO - Processing 2016-09
+2025-10-20 11:49:22,887 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/09
+2025-10-20 11:49:23,019 - INFO - Found 2 tables on page
+2025-10-20 11:49:23,019 - INFO - Table 0: 7 rows
+2025-10-20 11:49:23,019 - INFO - Table 1: 10 rows
+2025-10-20 11:49:23,020 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:49:23,020 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:23,021 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:23,021 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:23,022 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:23,023 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:23,023 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:24,024 - INFO - Processing 2016-10
+2025-10-20 11:49:24,025 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/10
+2025-10-20 11:49:24,123 - INFO - Found 2 tables on page
+2025-10-20 11:49:24,123 - INFO - Table 0: 8 rows
+2025-10-20 11:49:24,124 - INFO - Table 1: 6 rows
+2025-10-20 11:49:24,124 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:49:24,124 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:24,125 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:24,125 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:24,125 - INFO - Found 3 episodes in this month
+2025-10-20 11:49:25,135 - INFO - Processing 2016-11
+2025-10-20 11:49:25,136 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/11
+2025-10-20 11:49:25,252 - INFO - Found 2 tables on page
+2025-10-20 11:49:25,252 - INFO - Table 0: 7 rows
+2025-10-20 11:49:25,252 - INFO - Table 1: 8 rows
+2025-10-20 11:49:25,253 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:25,253 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:25,254 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:25,254 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:25,255 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:25,255 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:26,260 - INFO - Processing 2016-12
+2025-10-20 11:49:26,260 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/12
+2025-10-20 11:49:26,348 - INFO - Found 2 tables on page
+2025-10-20 11:49:26,349 - INFO - Table 0: 7 rows
+2025-10-20 11:49:26,349 - INFO - Table 1: 8 rows
+2025-10-20 11:49:26,349 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:26,350 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:26,350 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:26,351 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:26,351 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:26,351 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:27,355 - INFO - Processing 2017-01
+2025-10-20 11:49:27,355 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/01
+2025-10-20 11:49:27,465 - INFO - Found 2 tables on page
+2025-10-20 11:49:27,466 - INFO - Table 0: 8 rows
+2025-10-20 11:49:27,466 - INFO - Table 1: 10 rows
+2025-10-20 11:49:27,467 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:49:27,467 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:27,468 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:27,468 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:27,469 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:27,469 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:27,469 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:28,475 - INFO - Processing 2017-02
+2025-10-20 11:49:28,477 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/02
+2025-10-20 11:49:28,581 - INFO - Found 2 tables on page
+2025-10-20 11:49:28,581 - INFO - Table 0: 7 rows
+2025-10-20 11:49:28,581 - INFO - Table 1: 6 rows
+2025-10-20 11:49:28,582 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:49:28,582 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:28,583 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:28,583 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:28,583 - INFO - Found 3 episodes in this month
+2025-10-20 11:49:29,589 - INFO - Processing 2017-03
+2025-10-20 11:49:29,590 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/03
+2025-10-20 11:49:29,697 - INFO - Found 2 tables on page
+2025-10-20 11:49:29,697 - INFO - Table 0: 7 rows
+2025-10-20 11:49:29,698 - INFO - Table 1: 10 rows
+2025-10-20 11:49:29,699 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:49:29,699 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:29,700 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:29,700 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:29,701 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:29,701 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:29,701 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:30,707 - INFO - Processing 2017-04
+2025-10-20 11:49:30,708 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/04
+2025-10-20 11:49:30,793 - INFO - Found 2 tables on page
+2025-10-20 11:49:30,793 - INFO - Table 0: 8 rows
+2025-10-20 11:49:30,793 - INFO - Table 1: 4 rows
+2025-10-20 11:49:30,793 - INFO - Table 1 contains 2 episode rows
+2025-10-20 11:49:30,794 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:30,794 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:30,794 - INFO - Found 2 episodes in this month
+2025-10-20 11:49:31,799 - INFO - Processing 2017-05
+2025-10-20 11:49:31,800 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/05
+2025-10-20 11:49:31,906 - INFO - Found 2 tables on page
+2025-10-20 11:49:31,906 - INFO - Table 0: 7 rows
+2025-10-20 11:49:31,906 - INFO - Table 1: 10 rows
+2025-10-20 11:49:31,907 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:49:31,907 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:49:31,907 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:31,907 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:31,908 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:31,908 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:31,908 - INFO - Found 5 episodes in this month
+2025-10-20 11:49:32,914 - INFO - Processing 2017-06
+2025-10-20 11:49:32,916 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/06
+2025-10-20 11:49:33,086 - INFO - Found 2 tables on page
+2025-10-20 11:49:33,086 - INFO - Table 0: 7 rows
+2025-10-20 11:49:33,086 - INFO - Table 1: 8 rows
+2025-10-20 11:49:33,087 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:33,087 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:33,088 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:33,088 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:33,089 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:33,089 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:34,095 - INFO - Processing 2017-07
+2025-10-20 11:49:34,095 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/07
+2025-10-20 11:49:34,206 - INFO - Found 2 tables on page
+2025-10-20 11:49:34,206 - INFO - Table 0: 8 rows
+2025-10-20 11:49:34,207 - INFO - Table 1: 8 rows
+2025-10-20 11:49:34,207 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:34,208 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:34,208 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:34,209 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:34,209 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:34,209 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:35,215 - INFO - Processing 2017-08
+2025-10-20 11:49:35,216 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/08
+2025-10-20 11:49:35,335 - INFO - Found 2 tables on page
+2025-10-20 11:49:35,335 - INFO - Table 0: 7 rows
+2025-10-20 11:49:35,335 - INFO - Table 1: 8 rows
+2025-10-20 11:49:35,336 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:35,336 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:35,337 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:35,337 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:35,337 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:35,337 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:36,343 - INFO - Processing 2017-09
+2025-10-20 11:49:36,343 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/09
+2025-10-20 11:49:36,457 - INFO - Found 2 tables on page
+2025-10-20 11:49:36,457 - INFO - Table 0: 7 rows
+2025-10-20 11:49:36,458 - INFO - Table 1: 8 rows
+2025-10-20 11:49:36,458 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:36,459 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:36,460 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:36,460 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:36,461 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:36,461 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:37,463 - INFO - Processing 2017-10
+2025-10-20 11:49:37,465 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/10
+2025-10-20 11:49:37,576 - INFO - Found 2 tables on page
+2025-10-20 11:49:37,576 - INFO - Table 0: 8 rows
+2025-10-20 11:49:37,577 - INFO - Table 1: 6 rows
+2025-10-20 11:49:37,577 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:49:37,578 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:37,578 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:37,578 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:37,578 - INFO - Found 3 episodes in this month
+2025-10-20 11:49:38,584 - INFO - Processing 2017-11
+2025-10-20 11:49:38,585 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/11
+2025-10-20 11:49:38,697 - INFO - Found 2 tables on page
+2025-10-20 11:49:38,697 - INFO - Table 0: 7 rows
+2025-10-20 11:49:38,698 - INFO - Table 1: 6 rows
+2025-10-20 11:49:38,698 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:49:38,699 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:38,699 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:38,699 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:38,699 - INFO - Found 3 episodes in this month
+2025-10-20 11:49:39,705 - INFO - Processing 2017-12
+2025-10-20 11:49:39,706 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/12
+2025-10-20 11:49:39,796 - INFO - Found 2 tables on page
+2025-10-20 11:49:39,796 - INFO - Table 0: 8 rows
+2025-10-20 11:49:39,797 - INFO - Table 1: 6 rows
+2025-10-20 11:49:39,797 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:49:39,797 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:39,798 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:39,798 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:39,798 - INFO - Found 3 episodes in this month
+2025-10-20 11:49:40,804 - INFO - Processing 2018-01
+2025-10-20 11:49:40,805 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/01
+2025-10-20 11:49:40,915 - INFO - Found 2 tables on page
+2025-10-20 11:49:40,915 - INFO - Table 0: 7 rows
+2025-10-20 11:49:40,916 - INFO - Table 1: 8 rows
+2025-10-20 11:49:40,916 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:40,917 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:40,917 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:40,918 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:40,918 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:40,918 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:41,925 - INFO - Processing 2018-02
+2025-10-20 11:49:41,928 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/02
+2025-10-20 11:49:42,060 - INFO - Found 2 tables on page
+2025-10-20 11:49:42,060 - INFO - Table 0: 7 rows
+2025-10-20 11:49:42,060 - INFO - Table 1: 8 rows
+2025-10-20 11:49:42,061 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:42,061 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:42,062 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:42,063 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:42,063 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:42,063 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:43,069 - INFO - Processing 2018-03
+2025-10-20 11:49:43,070 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/03
+2025-10-20 11:49:43,271 - INFO - Found 2 tables on page
+2025-10-20 11:49:43,271 - INFO - Table 0: 7 rows
+2025-10-20 11:49:43,271 - INFO - Table 1: 8 rows
+2025-10-20 11:49:43,272 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:49:43,273 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:43,273 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:43,274 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:43,275 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:43,275 - INFO - Found 4 episodes in this month
+2025-10-20 11:49:44,280 - INFO - Processing 2018-04
+2025-10-20 11:49:44,280 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/04
+2025-10-20 11:49:44,421 - INFO - Found 2 tables on page
+2025-10-20 11:49:44,421 - INFO - Table 0: 8 rows
+2025-10-20 11:49:44,422 - INFO - Table 1: 4 rows
+2025-10-20 11:49:44,422 - INFO - Table 1 contains 2 episode rows
+2025-10-20 11:49:44,422 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:44,423 - INFO - Successfully parsed: swing by iTunes and leave us a rating and review
+2025-10-20 11:49:44,423 - INFO - Found 2 episodes in this month
+2025-10-20 11:49:45,429 - INFO - Processing 2018-05
+2025-10-20 11:49:45,429 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/05
+2025-10-20 11:49:45,569 - INFO - Found 2 tables on page
+2025-10-20 11:49:45,569 - INFO - Table 0: 7 rows
+2025-10-20 11:49:45,570 - INFO - Table 1: 12 rows
+2025-10-20 11:49:45,570 - INFO - Table 1 contains 6 episode rows
+2025-10-20 11:49:45,571 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:49:45,571 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:49:45,572 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:49:45,572 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:49:45,573 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:49:45,573 - INFO - Successfully parsed: Tumblr
+2025-10-20 11:49:45,573 - INFO - Found 6 episodes in this month
+2025-10-20 11:49:46,579 - INFO - Processing 2021-05
+2025-10-20 11:49:46,579 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2021/05
+2025-10-20 11:49:46,680 - INFO - Found 2 tables on page
+2025-10-20 11:49:46,680 - INFO - Table 0: 8 rows
+2025-10-20 11:49:46,680 - INFO - Table 1: 2 rows
+2025-10-20 11:49:46,680 - INFO - Table 1 contains 1 episode rows
+2025-10-20 11:49:46,680 - INFO - Successfully parsed: seincast@gmail.com
+2025-10-20 11:49:46,680 - INFO - Found 1 episodes in this month
+2025-10-20 11:49:47,687 - INFO - Processing 2021-08
+2025-10-20 11:49:47,688 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2021/08
+2025-10-20 11:49:47,800 - INFO - Found 2 tables on page
+2025-10-20 11:49:47,800 - INFO - Table 0: 8 rows
+2025-10-20 11:49:47,800 - INFO - Table 1: 2 rows
+2025-10-20 11:49:47,800 - INFO - Table 1 contains 1 episode rows
+2025-10-20 11:49:47,801 - INFO - Successfully parsed: Seincast - Jonathan Wolff
+2025-10-20 11:49:47,801 - INFO - Found 1 episodes in this month
+2025-10-20 11:49:48,813 - INFO - Saved episodes data to seincast_episodes/episodes_data.json
+2025-10-20 11:49:48,814 - INFO - DRY RUN complete! Found 200 episodes.
+2025-10-20 11:49:48,814 - INFO - Episodes data saved to episodes_data.json
+2025-10-20 11:49:48,814 - INFO - Run without --dry-run to actually download the episodes.
+2025-10-20 11:53:12,366 - INFO - Starting Seincast downloader...
+2025-10-20 11:53:12,367 - INFO - Fetching available months from main page...
+2025-10-20 11:53:13,096 - INFO - Found 49 archive months
+2025-10-20 11:53:13,096 - INFO - Processing 2014-07
+2025-10-20 11:53:13,096 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/07
+2025-10-20 11:53:13,179 - INFO - Found 2 tables on page
+2025-10-20 11:53:13,179 - INFO - Table 0: 7 rows
+2025-10-20 11:53:13,179 - INFO - Table 1: 10 rows
+2025-10-20 11:53:13,179 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:13,182 - INFO - Successfully parsed: Seincast004 The Robbery
+2025-10-20 11:53:13,182 - INFO - Successfully parsed: Seincast003 The Stake Out
+2025-10-20 11:53:13,182 - INFO - Successfully parsed: Seincast002 Male Unbonding
+2025-10-20 11:53:13,182 - INFO - Successfully parsed: Seincast001 The Seinfeld Chronicles
+2025-10-20 11:53:13,182 - INFO - Successfully parsed: Seincast000 Introductions
+2025-10-20 11:53:13,182 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:14,183 - INFO - Processing 2014-08
+2025-10-20 11:53:14,183 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/08
+2025-10-20 11:53:14,271 - INFO - Found 2 tables on page
+2025-10-20 11:53:14,272 - INFO - Table 0: 8 rows
+2025-10-20 11:53:14,272 - INFO - Table 1: 10 rows
+2025-10-20 11:53:14,272 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:14,273 - INFO - Successfully parsed: Seincast 009 - The Baby Shower
+2025-10-20 11:53:14,273 - INFO - Successfully parsed: Seincast008 The Busboy
+2025-10-20 11:53:14,274 - INFO - Successfully parsed: Seincast007 The Pony Remark
+2025-10-20 11:53:14,274 - INFO - Successfully parsed: Seincast006 The Ex-Girlfriend
+2025-10-20 11:53:14,274 - INFO - Successfully parsed: Seincast005 The Stock Tip
+2025-10-20 11:53:14,274 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:15,279 - INFO - Processing 2014-09
+2025-10-20 11:53:15,280 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/09
+2025-10-20 11:53:15,362 - INFO - Found 2 tables on page
+2025-10-20 11:53:15,362 - INFO - Table 0: 7 rows
+2025-10-20 11:53:15,362 - INFO - Table 1: 8 rows
+2025-10-20 11:53:15,362 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:15,363 - INFO - Successfully parsed: Seincast 013 - The Apartment
+2025-10-20 11:53:15,363 - INFO - Successfully parsed: Seincast 012 - The Phone Message The Bet aka The Lost Episode
+2025-10-20 11:53:15,363 - INFO - Successfully parsed: Seincast 011 - The Chinese Restaurant
+2025-10-20 11:53:15,363 - INFO - Successfully parsed: Seincast 010 - The Jacket
+2025-10-20 11:53:15,363 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:16,368 - INFO - Processing 2014-10
+2025-10-20 11:53:16,369 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/10
+2025-10-20 11:53:16,452 - INFO - Found 2 tables on page
+2025-10-20 11:53:16,452 - INFO - Table 0: 7 rows
+2025-10-20 11:53:16,452 - INFO - Table 1: 10 rows
+2025-10-20 11:53:16,453 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:16,453 - INFO - Successfully parsed: Seincast 018 - The Deal
+2025-10-20 11:53:16,454 - INFO - Successfully parsed: Seincast 017 - The Revenge
+2025-10-20 11:53:16,454 - INFO - Successfully parsed: Seincast 016 - The Heart Attack
+2025-10-20 11:53:16,454 - INFO - Successfully parsed: Seincast 015 - The Statue
+2025-10-20 11:53:16,455 - INFO - Successfully parsed: Seincast 014 - The Stranded
+2025-10-20 11:53:16,455 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:17,460 - INFO - Processing 2014-11
+2025-10-20 11:53:17,461 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/11
+2025-10-20 11:53:17,564 - INFO - Found 2 tables on page
+2025-10-20 11:53:17,565 - INFO - Table 0: 8 rows
+2025-10-20 11:53:17,565 - INFO - Table 1: 8 rows
+2025-10-20 11:53:17,565 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:17,565 - INFO - Successfully parsed: Seincast 022 - The Library
+2025-10-20 11:53:17,565 - INFO - Successfully parsed: Seincast 021 - The Dog
+2025-10-20 11:53:17,566 - INFO - Successfully parsed: Seincast 020 - The Truth
+2025-10-20 11:53:17,567 - INFO - Successfully parsed: Seincast 019 - The Note
+2025-10-20 11:53:17,567 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:18,572 - INFO - Processing 2014-12
+2025-10-20 11:53:18,572 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2014/12
+2025-10-20 11:53:18,672 - INFO - Found 2 tables on page
+2025-10-20 11:53:18,672 - INFO - Table 0: 7 rows
+2025-10-20 11:53:18,672 - INFO - Table 1: 10 rows
+2025-10-20 11:53:18,672 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:18,673 - INFO - Successfully parsed: Seincast 026 - The Tape
+2025-10-20 11:53:18,673 - INFO - Successfully parsed: Seincast Interview - Peter Mehlman
+2025-10-20 11:53:18,673 - INFO - Successfully parsed: Seincast 025 - The Cafe
+2025-10-20 11:53:18,673 - INFO - Successfully parsed: Seincast 024 - The Parking Garage
+2025-10-20 11:53:18,674 - INFO - Successfully parsed: Seincast 023 - The Pen
+2025-10-20 11:53:18,674 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:19,679 - INFO - Processing 2015-01
+2025-10-20 11:53:19,679 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/01
+2025-10-20 11:53:19,789 - INFO - Found 2 tables on page
+2025-10-20 11:53:19,789 - INFO - Table 0: 7 rows
+2025-10-20 11:53:19,789 - INFO - Table 1: 10 rows
+2025-10-20 11:53:19,789 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:19,789 - INFO - Successfully parsed: Seincast 031 - The Subway
+2025-10-20 11:53:19,790 - INFO - Successfully parsed: Seincast 030 - The Suicide
+2025-10-20 11:53:19,790 - INFO - Successfully parsed: Seincast 029 - The Red Dot
+2025-10-20 11:53:19,790 - INFO - Successfully parsed: Seincast 028 - The Alternate Side
+2025-10-20 11:53:19,790 - INFO - Successfully parsed: Seincast 027 - The Nose Job
+2025-10-20 11:53:19,790 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:20,796 - INFO - Processing 2015-02
+2025-10-20 11:53:20,797 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/02
+2025-10-20 11:53:20,958 - INFO - Found 2 tables on page
+2025-10-20 11:53:20,958 - INFO - Table 0: 7 rows
+2025-10-20 11:53:20,958 - INFO - Table 1: 10 rows
+2025-10-20 11:53:20,959 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:20,959 - INFO - Successfully parsed: Seincast 035 - The Limo
+2025-10-20 11:53:20,959 - INFO - Successfully parsed: Seincast Review - Fish in the Dark
+2025-10-20 11:53:20,959 - INFO - Successfully parsed: Seincast 034 - The Fix-Up
+2025-10-20 11:53:20,959 - INFO - Successfully parsed: Seincast 033 - The Boyfriend
+2025-10-20 11:53:20,960 - INFO - Successfully parsed: Seincast 032 - The Pez Dispenser
+2025-10-20 11:53:20,960 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:21,965 - INFO - Processing 2015-03
+2025-10-20 11:53:21,966 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/03
+2025-10-20 11:53:22,073 - INFO - Found 2 tables on page
+2025-10-20 11:53:22,073 - INFO - Table 0: 8 rows
+2025-10-20 11:53:22,073 - INFO - Table 1: 8 rows
+2025-10-20 11:53:22,073 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:22,073 - INFO - Successfully parsed: Seincast 039 - The Keys
+2025-10-20 11:53:22,074 - INFO - Successfully parsed: Seincast 038 - The Parking Space
+2025-10-20 11:53:22,074 - INFO - Successfully parsed: Seincast 037 - The Letter
+2025-10-20 11:53:22,074 - INFO - Successfully parsed: Seincast 036 - The Good Samaritan
+2025-10-20 11:53:22,074 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:23,079 - INFO - Processing 2015-04
+2025-10-20 11:53:23,080 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/04
+2025-10-20 11:53:23,199 - INFO - Found 2 tables on page
+2025-10-20 11:53:23,199 - INFO - Table 0: 7 rows
+2025-10-20 11:53:23,199 - INFO - Table 1: 14 rows
+2025-10-20 11:53:23,199 - INFO - Table 1 contains 7 episode rows
+2025-10-20 11:53:23,200 - INFO - Successfully parsed: Seincast 046 - The Watch
+2025-10-20 11:53:23,200 - INFO - Successfully parsed: Seincast News - Hulu Lands Seinfeld Streaming Deal
+2025-10-20 11:53:23,200 - INFO - Successfully parsed: Seincast 045 - The Wallet
+2025-10-20 11:53:23,200 - INFO - Successfully parsed: Seincast 043 044 - The Pitch The Ticket
+2025-10-20 11:53:23,201 - INFO - Successfully parsed: Seincast 042 - The Trip Part 2
+2025-10-20 11:53:23,201 - INFO - Successfully parsed: Seincast 041 - The Trip Part 1
+2025-10-20 11:53:23,201 - INFO - Successfully parsed: Seincast Recap Seasons 1-3
+2025-10-20 11:53:23,201 - INFO - Found 7 episodes in this month
+2025-10-20 11:53:24,206 - INFO - Processing 2015-05
+2025-10-20 11:53:24,207 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/05
+2025-10-20 11:53:24,325 - INFO - Found 2 tables on page
+2025-10-20 11:53:24,325 - INFO - Table 0: 8 rows
+2025-10-20 11:53:24,325 - INFO - Table 1: 8 rows
+2025-10-20 11:53:24,325 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:24,326 - INFO - Successfully parsed: Seincast 050 - The Virgin
+2025-10-20 11:53:24,326 - INFO - Successfully parsed: Seincast 049 - The Opera
+2025-10-20 11:53:24,326 - INFO - Successfully parsed: Seincast 048 - The Cheever Letters
+2025-10-20 11:53:24,326 - INFO - Successfully parsed: Seincast 047 - The Bubble Boy
+2025-10-20 11:53:24,326 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:25,331 - INFO - Processing 2015-06
+2025-10-20 11:53:25,331 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/06
+2025-10-20 11:53:25,429 - INFO - Found 2 tables on page
+2025-10-20 11:53:25,429 - INFO - Table 0: 7 rows
+2025-10-20 11:53:25,429 - INFO - Table 1: 8 rows
+2025-10-20 11:53:25,429 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:25,429 - INFO - Successfully parsed: Seincast 054 - The Visa
+2025-10-20 11:53:25,430 - INFO - Successfully parsed: Seincast 053 - The Pick
+2025-10-20 11:53:25,430 - INFO - Successfully parsed: Seincast 052 - The Airport
+2025-10-20 11:53:25,430 - INFO - Successfully parsed: Seincast 051 - The Contest
+2025-10-20 11:53:25,430 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:26,438 - INFO - Processing 2015-07
+2025-10-20 11:53:26,439 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/07
+2025-10-20 11:53:26,549 - INFO - Found 2 tables on page
+2025-10-20 11:53:26,549 - INFO - Table 0: 7 rows
+2025-10-20 11:53:26,549 - INFO - Table 1: 10 rows
+2025-10-20 11:53:26,549 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:26,550 - INFO - Successfully parsed: Seincast 059 - The Implant
+2025-10-20 11:53:26,550 - INFO - Successfully parsed: Seincast 058 - The Old Man
+2025-10-20 11:53:26,550 - INFO - Successfully parsed: Seincast 057 - The Shoes
+2025-10-20 11:53:26,550 - INFO - Successfully parsed: Seincast 056 - The Outing
+2025-10-20 11:53:26,551 - INFO - Successfully parsed: Seincast 055 - The Movie
+2025-10-20 11:53:26,551 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:27,556 - INFO - Processing 2015-08
+2025-10-20 11:53:27,556 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/08
+2025-10-20 11:53:27,668 - INFO - Found 2 tables on page
+2025-10-20 11:53:27,668 - INFO - Table 0: 8 rows
+2025-10-20 11:53:27,668 - INFO - Table 1: 10 rows
+2025-10-20 11:53:27,668 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:27,669 - INFO - Successfully parsed: Seincast 064 - The Pilot Part 2
+2025-10-20 11:53:27,669 - INFO - Successfully parsed: Seincast 063 - The Pilot P1
+2025-10-20 11:53:27,669 - INFO - Successfully parsed: Seincast 062 - The Smelly Car
+2025-10-20 11:53:27,669 - INFO - Successfully parsed: Seincast 061 - The Junior Mint
+2025-10-20 11:53:27,669 - INFO - Successfully parsed: Seincast 060 - The Handicap Spot
+2025-10-20 11:53:27,670 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:28,675 - INFO - Processing 2015-09
+2025-10-20 11:53:28,675 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/09
+2025-10-20 11:53:28,841 - INFO - Found 2 tables on page
+2025-10-20 11:53:28,841 - INFO - Table 0: 7 rows
+2025-10-20 11:53:28,841 - INFO - Table 1: 6 rows
+2025-10-20 11:53:28,841 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:53:28,842 - INFO - Successfully parsed: Seincast Interview - Peter Mehlman 2
+2025-10-20 11:53:28,842 - INFO - Successfully parsed: Seincast Interview - Tom Leopold
+2025-10-20 11:53:28,842 - INFO - Successfully parsed: Seincast Recap Season 4
+2025-10-20 11:53:28,842 - INFO - Found 3 episodes in this month
+2025-10-20 11:53:29,847 - INFO - Processing 2015-10
+2025-10-20 11:53:29,847 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/10
+2025-10-20 11:53:29,956 - INFO - Found 2 tables on page
+2025-10-20 11:53:29,956 - INFO - Table 0: 7 rows
+2025-10-20 11:53:29,956 - INFO - Table 1: 10 rows
+2025-10-20 11:53:29,957 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:29,957 - INFO - Successfully parsed: Seincast 069 - The Bris
+2025-10-20 11:53:29,958 - INFO - Successfully parsed: Seincast 068 - The Sniffing Accountant
+2025-10-20 11:53:29,958 - INFO - Successfully parsed: Seincast 067 - The Puffy Shirt
+2025-10-20 11:53:29,958 - INFO - Successfully parsed: Seincast 066 - The Glasses
+2025-10-20 11:53:29,958 - INFO - Successfully parsed: Seincast 065 - The Mango
+2025-10-20 11:53:29,958 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:30,964 - INFO - Processing 2015-11
+2025-10-20 11:53:30,964 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/11
+2025-10-20 11:53:31,062 - INFO - Found 2 tables on page
+2025-10-20 11:53:31,063 - INFO - Table 0: 8 rows
+2025-10-20 11:53:31,063 - INFO - Table 1: 8 rows
+2025-10-20 11:53:31,063 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:31,063 - INFO - Successfully parsed: Seincast 073 - The Masseuse
+2025-10-20 11:53:31,064 - INFO - Successfully parsed: Seincast 072 - The Barber
+2025-10-20 11:53:31,064 - INFO - Successfully parsed: Seincast 071 - The Non-Fat Yogurt
+2025-10-20 11:53:31,064 - INFO - Successfully parsed: Seincast 070 - The Lip Reader
+2025-10-20 11:53:31,064 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:32,068 - INFO - Processing 2015-12
+2025-10-20 11:53:32,069 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2015/12
+2025-10-20 11:53:32,176 - INFO - Found 2 tables on page
+2025-10-20 11:53:32,176 - INFO - Table 0: 7 rows
+2025-10-20 11:53:32,177 - INFO - Table 1: 10 rows
+2025-10-20 11:53:32,177 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:32,177 - INFO - Successfully parsed: Seincast 078 - The Dinner Party
+2025-10-20 11:53:32,178 - INFO - Successfully parsed: Seincast 077 - The Marine Biologist
+2025-10-20 11:53:32,178 - INFO - Successfully parsed: Seincast 076 - The Stall
+2025-10-20 11:53:32,178 - INFO - Successfully parsed: Seincast 075 - The Conversion
+2025-10-20 11:53:32,179 - INFO - Successfully parsed: Seincast 074 - The Cigar Store Indian
+2025-10-20 11:53:32,179 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:33,180 - INFO - Processing 2016-01
+2025-10-20 11:53:33,181 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/01
+2025-10-20 11:53:33,292 - INFO - Found 2 tables on page
+2025-10-20 11:53:33,292 - INFO - Table 0: 8 rows
+2025-10-20 11:53:33,292 - INFO - Table 1: 10 rows
+2025-10-20 11:53:33,293 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:33,294 - INFO - Successfully parsed: Seincast 083 - The Raincoats Part 2
+2025-10-20 11:53:33,294 - INFO - Successfully parsed: Seincast 082 - The Raincoats Part 1
+2025-10-20 11:53:33,294 - INFO - Successfully parsed: Seincast 081 - The Wife
+2025-10-20 11:53:33,295 - INFO - Successfully parsed: Seincast 080 - The Stand-In
+2025-10-20 11:53:33,295 - INFO - Successfully parsed: Seincast 079 - The Pie
+2025-10-20 11:53:33,295 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:34,300 - INFO - Processing 2016-02
+2025-10-20 11:53:34,301 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/02
+2025-10-20 11:53:34,409 - INFO - Found 2 tables on page
+2025-10-20 11:53:34,409 - INFO - Table 0: 7 rows
+2025-10-20 11:53:34,410 - INFO - Table 1: 8 rows
+2025-10-20 11:53:34,410 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:34,410 - INFO - Successfully parsed: Seincast Recap - Season 5
+2025-10-20 11:53:34,411 - INFO - Successfully parsed: Seincast 086 - The Opposite
+2025-10-20 11:53:34,411 - INFO - Successfully parsed: Seincast 085 - The Hamptons
+2025-10-20 11:53:34,411 - INFO - Successfully parsed: Seincast 084 - The Fire
+2025-10-20 11:53:34,411 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:35,418 - INFO - Processing 2016-03
+2025-10-20 11:53:35,418 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/03
+2025-10-20 11:53:35,568 - INFO - Found 2 tables on page
+2025-10-20 11:53:35,568 - INFO - Table 0: 7 rows
+2025-10-20 11:53:35,568 - INFO - Table 1: 4 rows
+2025-10-20 11:53:35,568 - INFO - Table 1 contains 2 episode rows
+2025-10-20 11:53:35,569 - INFO - Successfully parsed: Seincast Interview - Melanie Smith
+2025-10-20 11:53:35,569 - INFO - Successfully parsed: Seincast Interview - Danny Woodburn
+2025-10-20 11:53:35,569 - INFO - Found 2 episodes in this month
+2025-10-20 11:53:36,575 - INFO - Processing 2016-04
+2025-10-20 11:53:36,576 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/04
+2025-10-20 11:53:36,889 - INFO - Found 2 tables on page
+2025-10-20 11:53:36,890 - INFO - Table 0: 7 rows
+2025-10-20 11:53:36,890 - INFO - Table 1: 8 rows
+2025-10-20 11:53:36,890 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:36,891 - INFO - Successfully parsed: Seincast 090 - The Chinese Woman
+2025-10-20 11:53:36,891 - INFO - Successfully parsed: Seincast 089 - The Pledge Drive
+2025-10-20 11:53:36,891 - INFO - Successfully parsed: Seincast 088 - The Big Salad
+2025-10-20 11:53:36,892 - INFO - Successfully parsed: Seincast 087 - The Chaperone
+2025-10-20 11:53:36,892 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:37,892 - INFO - Processing 2016-05
+2025-10-20 11:53:37,892 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/05
+2025-10-20 11:53:38,059 - INFO - Found 2 tables on page
+2025-10-20 11:53:38,059 - INFO - Table 0: 8 rows
+2025-10-20 11:53:38,059 - INFO - Table 1: 6 rows
+2025-10-20 11:53:38,060 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:53:38,060 - INFO - Successfully parsed: Seincast 092 - The Gymnast
+2025-10-20 11:53:38,060 - INFO - Successfully parsed: Seincast Update
+2025-10-20 11:53:38,061 - INFO - Successfully parsed: Seincast 091 - The Couch
+2025-10-20 11:53:38,061 - INFO - Found 3 episodes in this month
+2025-10-20 11:53:39,063 - INFO - Processing 2016-06
+2025-10-20 11:53:39,063 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/06
+2025-10-20 11:53:39,185 - INFO - Found 2 tables on page
+2025-10-20 11:53:39,185 - INFO - Table 0: 7 rows
+2025-10-20 11:53:39,186 - INFO - Table 1: 10 rows
+2025-10-20 11:53:39,187 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:39,187 - INFO - Successfully parsed: Seincast 097 - The Switch
+2025-10-20 11:53:39,188 - INFO - Successfully parsed: Seincast 096 - The Race
+2025-10-20 11:53:39,188 - INFO - Successfully parsed: Seincast 095 - The Secretary
+2025-10-20 11:53:39,188 - INFO - Successfully parsed: Seincast 094 - The Mom and Pop Store
+2025-10-20 11:53:39,189 - INFO - Successfully parsed: Seincast 093 - The Soup
+2025-10-20 11:53:39,189 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:40,197 - INFO - Processing 2016-07
+2025-10-20 11:53:40,198 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/07
+2025-10-20 11:53:40,413 - INFO - Found 2 tables on page
+2025-10-20 11:53:40,414 - INFO - Table 0: 8 rows
+2025-10-20 11:53:40,414 - INFO - Table 1: 12 rows
+2025-10-20 11:53:40,414 - INFO - Table 1 contains 6 episode rows
+2025-10-20 11:53:40,415 - INFO - Successfully parsed: Seincast 101 - The Highlights of 100 Part 2
+2025-10-20 11:53:40,415 - INFO - Successfully parsed: Seincast 100 - The Highlights of 100 Part 1
+2025-10-20 11:53:40,415 - INFO - Successfully parsed: Seincast Update - 100th Episode
+2025-10-20 11:53:40,415 - INFO - Successfully parsed: Seincast 099 - The Scofflaw
+2025-10-20 11:53:40,416 - INFO - Successfully parsed: Seincast 098 - The Label Maker
+2025-10-20 11:53:40,416 - INFO - Successfully parsed: Seincast Interview - Jennifer Armstrong
+2025-10-20 11:53:40,416 - INFO - Found 6 episodes in this month
+2025-10-20 11:53:41,421 - INFO - Processing 2016-08
+2025-10-20 11:53:41,421 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/08
+2025-10-20 11:53:41,708 - INFO - Found 2 tables on page
+2025-10-20 11:53:41,708 - INFO - Table 0: 7 rows
+2025-10-20 11:53:41,708 - INFO - Table 1: 8 rows
+2025-10-20 11:53:41,709 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:41,709 - INFO - Successfully parsed: Seincast 105 - The Jimmy
+2025-10-20 11:53:41,709 - INFO - Successfully parsed: Seincast 104 - The Doorman
+2025-10-20 11:53:41,710 - INFO - Successfully parsed: Seincast 103 - The Kiss Hello
+2025-10-20 11:53:41,710 - INFO - Successfully parsed: Seincast 102 - The Beard
+2025-10-20 11:53:41,710 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:42,715 - INFO - Processing 2016-09
+2025-10-20 11:53:42,716 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/09
+2025-10-20 11:53:42,826 - INFO - Found 2 tables on page
+2025-10-20 11:53:42,826 - INFO - Table 0: 7 rows
+2025-10-20 11:53:42,826 - INFO - Table 1: 10 rows
+2025-10-20 11:53:42,827 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:42,827 - INFO - Successfully parsed: Seincast 110 - The Understudy
+2025-10-20 11:53:42,828 - INFO - Successfully parsed: Seincast 109 - The Face Painter
+2025-10-20 11:53:42,828 - INFO - Successfully parsed: Seincast 108 - The Diplomats Club
+2025-10-20 11:53:42,828 - INFO - Successfully parsed: Seincast 107 - The Fusilli Jerry
+2025-10-20 11:53:42,829 - INFO - Successfully parsed: Seincast 106 - The Doodle
+2025-10-20 11:53:42,829 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:43,834 - INFO - Processing 2016-10
+2025-10-20 11:53:43,834 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/10
+2025-10-20 11:53:43,944 - INFO - Found 2 tables on page
+2025-10-20 11:53:43,944 - INFO - Table 0: 8 rows
+2025-10-20 11:53:43,944 - INFO - Table 1: 6 rows
+2025-10-20 11:53:43,945 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:53:43,945 - INFO - Successfully parsed: Seincast 112 - The Postponement
+2025-10-20 11:53:43,945 - INFO - Successfully parsed: Seincast 111 - The Engagement
+2025-10-20 11:53:43,946 - INFO - Successfully parsed: Seincast Recap - Season 6
+2025-10-20 11:53:43,946 - INFO - Found 3 episodes in this month
+2025-10-20 11:53:44,951 - INFO - Processing 2016-11
+2025-10-20 11:53:44,951 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/11
+2025-10-20 11:53:45,065 - INFO - Found 2 tables on page
+2025-10-20 11:53:45,065 - INFO - Table 0: 7 rows
+2025-10-20 11:53:45,066 - INFO - Table 1: 8 rows
+2025-10-20 11:53:45,066 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:45,066 - INFO - Successfully parsed: Seincast 116 - The Soup Nazi
+2025-10-20 11:53:45,067 - INFO - Successfully parsed: Seincast 115 - The Hot Tub
+2025-10-20 11:53:45,068 - INFO - Successfully parsed: Seincast 114 - The Wink
+2025-10-20 11:53:45,069 - INFO - Successfully parsed: Seincast 113 - The Maestro
+2025-10-20 11:53:45,069 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:46,074 - INFO - Processing 2016-12
+2025-10-20 11:53:46,074 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2016/12
+2025-10-20 11:53:46,190 - INFO - Found 2 tables on page
+2025-10-20 11:53:46,190 - INFO - Table 0: 7 rows
+2025-10-20 11:53:46,191 - INFO - Table 1: 8 rows
+2025-10-20 11:53:46,191 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:46,192 - INFO - Successfully parsed: Seincast 120 - The Gum
+2025-10-20 11:53:46,193 - INFO - Successfully parsed: Seincast 119 - The Sponge
+2025-10-20 11:53:46,193 - INFO - Successfully parsed: Seincast 118 - The Pool Guy
+2025-10-20 11:53:46,194 - INFO - Successfully parsed: Seincast 117 - The Secret Code
+2025-10-20 11:53:46,194 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:47,196 - INFO - Processing 2017-01
+2025-10-20 11:53:47,196 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/01
+2025-10-20 11:53:47,303 - INFO - Found 2 tables on page
+2025-10-20 11:53:47,303 - INFO - Table 0: 8 rows
+2025-10-20 11:53:47,303 - INFO - Table 1: 10 rows
+2025-10-20 11:53:47,303 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:47,304 - INFO - Successfully parsed: Seincast 125 - The Cadillac Part 2
+2025-10-20 11:53:47,304 - INFO - Successfully parsed: Seincast - 124 The Cadillac Part 1
+2025-10-20 11:53:47,305 - INFO - Successfully parsed: Seincast 123 - The Seven
+2025-10-20 11:53:47,305 - INFO - Successfully parsed: Seincast 122 - The Caddy
+2025-10-20 11:53:47,305 - INFO - Successfully parsed: Seincast 121 - The Rye
+2025-10-20 11:53:47,305 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:48,306 - INFO - Processing 2017-02
+2025-10-20 11:53:48,306 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/02
+2025-10-20 11:53:48,409 - INFO - Found 2 tables on page
+2025-10-20 11:53:48,409 - INFO - Table 0: 7 rows
+2025-10-20 11:53:48,409 - INFO - Table 1: 6 rows
+2025-10-20 11:53:48,410 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:53:48,410 - INFO - Successfully parsed: Seincast 128 - The Friars Club
+2025-10-20 11:53:48,410 - INFO - Successfully parsed: Seincast 127 - The Doll
+2025-10-20 11:53:48,411 - INFO - Successfully parsed: Seincast 126 - The Shower Head
+2025-10-20 11:53:48,411 - INFO - Found 3 episodes in this month
+2025-10-20 11:53:49,416 - INFO - Processing 2017-03
+2025-10-20 11:53:49,416 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/03
+2025-10-20 11:53:49,551 - INFO - Found 2 tables on page
+2025-10-20 11:53:49,552 - INFO - Table 0: 7 rows
+2025-10-20 11:53:49,552 - INFO - Table 1: 10 rows
+2025-10-20 11:53:49,553 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:49,553 - INFO - Successfully parsed: Seincast 133 - The Wait Out
+2025-10-20 11:53:49,553 - INFO - Successfully parsed: Seincast 132 - The Bottle Deposit Part 2
+2025-10-20 11:53:49,554 - INFO - Successfully parsed: Seincast 131 - The Bottle Deposit Part 1
+2025-10-20 11:53:49,554 - INFO - Successfully parsed: Seincast 130 - The Calzone
+2025-10-20 11:53:49,554 - INFO - Successfully parsed: Seincast 129 - The Wig Master
+2025-10-20 11:53:49,554 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:50,560 - INFO - Processing 2017-04
+2025-10-20 11:53:50,564 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/04
+2025-10-20 11:53:50,864 - INFO - Found 2 tables on page
+2025-10-20 11:53:50,864 - INFO - Table 0: 8 rows
+2025-10-20 11:53:50,864 - INFO - Table 1: 4 rows
+2025-10-20 11:53:50,864 - INFO - Table 1 contains 2 episode rows
+2025-10-20 11:53:50,864 - INFO - Successfully parsed: Seincast Update - Season 7 Recap
+2025-10-20 11:53:50,865 - INFO - Successfully parsed: Seincast 134 - The Invitations
+2025-10-20 11:53:50,865 - INFO - Found 2 episodes in this month
+2025-10-20 11:53:51,870 - INFO - Processing 2017-05
+2025-10-20 11:53:51,871 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/05
+2025-10-20 11:53:52,034 - INFO - Found 2 tables on page
+2025-10-20 11:53:52,034 - INFO - Table 0: 7 rows
+2025-10-20 11:53:52,034 - INFO - Table 1: 10 rows
+2025-10-20 11:53:52,035 - INFO - Table 1 contains 5 episode rows
+2025-10-20 11:53:52,036 - INFO - Successfully parsed: Seincast 137 - The Bizarro Jerry
+2025-10-20 11:53:52,036 - INFO - Successfully parsed: Seincast 136 - The Soul Mate
+2025-10-20 11:53:52,037 - INFO - Successfully parsed: Seincast 135 - The Foundation
+2025-10-20 11:53:52,037 - INFO - Successfully parsed: Seincast Recap - Season 7 Part 2
+2025-10-20 11:53:52,037 - INFO - Successfully parsed: Seincast Recap - Season 7 Part 1
+2025-10-20 11:53:52,037 - INFO - Found 5 episodes in this month
+2025-10-20 11:53:53,042 - INFO - Processing 2017-06
+2025-10-20 11:53:53,042 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/06
+2025-10-20 11:53:53,151 - INFO - Found 2 tables on page
+2025-10-20 11:53:53,151 - INFO - Table 0: 7 rows
+2025-10-20 11:53:53,151 - INFO - Table 1: 8 rows
+2025-10-20 11:53:53,152 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:53,152 - INFO - Successfully parsed: Seincast 141 - The Checks
+2025-10-20 11:53:53,153 - INFO - Successfully parsed: Seincast 140 - The Fatigues
+2025-10-20 11:53:53,153 - INFO - Successfully parsed: Seincast 139 - The Package
+2025-10-20 11:53:53,153 - INFO - Successfully parsed: Seincast 138 - The Little Kicks
+2025-10-20 11:53:53,153 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:54,159 - INFO - Processing 2017-07
+2025-10-20 11:53:54,160 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/07
+2025-10-20 11:53:54,272 - INFO - Found 2 tables on page
+2025-10-20 11:53:54,272 - INFO - Table 0: 8 rows
+2025-10-20 11:53:54,272 - INFO - Table 1: 8 rows
+2025-10-20 11:53:54,273 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:54,274 - INFO - Successfully parsed: Seincast 145 - The Little Jerry
+2025-10-20 11:53:54,274 - INFO - Successfully parsed: Seincast 144 - The Andrea Doria
+2025-10-20 11:53:54,275 - INFO - Successfully parsed: Seincast 143 - The Abstinence
+2025-10-20 11:53:54,275 - INFO - Successfully parsed: Seincast 142 - The Chicken Roaster
+2025-10-20 11:53:54,275 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:55,280 - INFO - Processing 2017-08
+2025-10-20 11:53:55,281 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/08
+2025-10-20 11:53:55,414 - INFO - Found 2 tables on page
+2025-10-20 11:53:55,414 - INFO - Table 0: 7 rows
+2025-10-20 11:53:55,415 - INFO - Table 1: 8 rows
+2025-10-20 11:53:55,415 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:55,416 - INFO - Successfully parsed: Seincast 149 - The Susie
+2025-10-20 11:53:55,416 - INFO - Successfully parsed: Seincast 148 - The Van Buren Boys
+2025-10-20 11:53:55,417 - INFO - Successfully parsed: Seincast 147 - The Comeback
+2025-10-20 11:53:55,417 - INFO - Successfully parsed: Seincast 146 - The Money
+2025-10-20 11:53:55,418 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:56,424 - INFO - Processing 2017-09
+2025-10-20 11:53:56,425 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/09
+2025-10-20 11:53:56,604 - INFO - Found 2 tables on page
+2025-10-20 11:53:56,604 - INFO - Table 0: 7 rows
+2025-10-20 11:53:56,604 - INFO - Table 1: 8 rows
+2025-10-20 11:53:56,605 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:53:56,605 - INFO - Successfully parsed: Seincast 153 - The Yada Yada
+2025-10-20 11:53:56,606 - INFO - Successfully parsed: Seincast 152 - The Nap
+2025-10-20 11:53:56,606 - INFO - Successfully parsed: Seincast 151 - The English Patient
+2025-10-20 11:53:56,606 - INFO - Successfully parsed: Seincast 150 - The Pothole
+2025-10-20 11:53:56,607 - INFO - Found 4 episodes in this month
+2025-10-20 11:53:57,612 - INFO - Processing 2017-10
+2025-10-20 11:53:57,613 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/10
+2025-10-20 11:53:57,799 - INFO - Found 2 tables on page
+2025-10-20 11:53:57,800 - INFO - Table 0: 8 rows
+2025-10-20 11:53:57,800 - INFO - Table 1: 6 rows
+2025-10-20 11:53:57,801 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:53:57,802 - INFO - Successfully parsed: Seincast 156 - The Summer of George
+2025-10-20 11:53:57,802 - INFO - Successfully parsed: Seincast 155 - The Muffin Tops
+2025-10-20 11:53:57,803 - INFO - Successfully parsed: Seincast 154 - The Millennium
+2025-10-20 11:53:57,803 - INFO - Found 3 episodes in this month
+2025-10-20 11:53:58,808 - INFO - Processing 2017-11
+2025-10-20 11:53:58,809 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/11
+2025-10-20 11:53:58,920 - INFO - Found 2 tables on page
+2025-10-20 11:53:58,921 - INFO - Table 0: 7 rows
+2025-10-20 11:53:58,921 - INFO - Table 1: 6 rows
+2025-10-20 11:53:58,921 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:53:58,922 - INFO - Successfully parsed: Seincast 158 - The Voice
+2025-10-20 11:53:58,922 - INFO - Successfully parsed: Seincast 157 - The Butter Shave
+2025-10-20 11:53:58,923 - INFO - Successfully parsed: Seincast Recap - Season 8
+2025-10-20 11:53:58,923 - INFO - Found 3 episodes in this month
+2025-10-20 11:53:59,928 - INFO - Processing 2017-12
+2025-10-20 11:53:59,930 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2017/12
+2025-10-20 11:54:00,060 - INFO - Found 2 tables on page
+2025-10-20 11:54:00,061 - INFO - Table 0: 8 rows
+2025-10-20 11:54:00,061 - INFO - Table 1: 6 rows
+2025-10-20 11:54:00,061 - INFO - Table 1 contains 3 episode rows
+2025-10-20 11:54:00,061 - INFO - Successfully parsed: Seincast Special - Happy Festivus
+2025-10-20 11:54:00,062 - INFO - Successfully parsed: Seincast 160 - The Blood
+2025-10-20 11:54:00,062 - INFO - Successfully parsed: Seincast 159 - The Serenity Now
+2025-10-20 11:54:00,062 - INFO - Found 3 episodes in this month
+2025-10-20 11:54:01,068 - INFO - Processing 2018-01
+2025-10-20 11:54:01,069 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/01
+2025-10-20 11:54:01,190 - INFO - Found 2 tables on page
+2025-10-20 11:54:01,190 - INFO - Table 0: 7 rows
+2025-10-20 11:54:01,190 - INFO - Table 1: 8 rows
+2025-10-20 11:54:01,191 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:54:01,191 - INFO - Successfully parsed: Seincast 164 - The Betrayal
+2025-10-20 11:54:01,192 - INFO - Successfully parsed: Seincast 163 - The Strike
+2025-10-20 11:54:01,192 - INFO - Successfully parsed: Seincast 162 - The Merv Griffin Show
+2025-10-20 11:54:01,193 - INFO - Successfully parsed: Seincast 161 - The Junk Mail
+2025-10-20 11:54:01,193 - INFO - Found 4 episodes in this month
+2025-10-20 11:54:02,198 - INFO - Processing 2018-02
+2025-10-20 11:54:02,199 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/02
+2025-10-20 11:54:02,345 - INFO - Found 2 tables on page
+2025-10-20 11:54:02,345 - INFO - Table 0: 7 rows
+2025-10-20 11:54:02,346 - INFO - Table 1: 8 rows
+2025-10-20 11:54:02,347 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:54:02,348 - INFO - Successfully parsed: Seincast 168 - The Reverse Peephole
+2025-10-20 11:54:02,348 - INFO - Successfully parsed: Seincast 167 - The Dealership
+2025-10-20 11:54:02,349 - INFO - Successfully parsed: Seincast 166 - The Strike
+2025-10-20 11:54:02,349 - INFO - Successfully parsed: Seincast 165 - The Apology
+2025-10-20 11:54:02,349 - INFO - Found 4 episodes in this month
+2025-10-20 11:54:03,355 - INFO - Processing 2018-03
+2025-10-20 11:54:03,356 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/03
+2025-10-20 11:54:03,493 - INFO - Found 2 tables on page
+2025-10-20 11:54:03,494 - INFO - Table 0: 7 rows
+2025-10-20 11:54:03,494 - INFO - Table 1: 8 rows
+2025-10-20 11:54:03,495 - INFO - Table 1 contains 4 episode rows
+2025-10-20 11:54:03,495 - INFO - Successfully parsed: Seincast 172 - The Burning
+2025-10-20 11:54:03,496 - INFO - Successfully parsed: Seincast 171 - The Wizard
+2025-10-20 11:54:03,496 - INFO - Successfully parsed: Seincast 170 - The Strongbox
+2025-10-20 11:54:03,497 - INFO - Successfully parsed: Seincast 169 - The Cartoon
+2025-10-20 11:54:03,497 - INFO - Found 4 episodes in this month
+2025-10-20 11:54:04,497 - INFO - Processing 2018-04
+2025-10-20 11:54:04,498 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/04
+2025-10-20 11:54:04,618 - INFO - Found 2 tables on page
+2025-10-20 11:54:04,618 - INFO - Table 0: 8 rows
+2025-10-20 11:54:04,619 - INFO - Table 1: 4 rows
+2025-10-20 11:54:04,619 - INFO - Table 1 contains 2 episode rows
+2025-10-20 11:54:04,620 - INFO - Successfully parsed: Seincast 174 - The Frogger
+2025-10-20 11:54:04,620 - INFO - Successfully parsed: Seincast 173 - The Bookstore
+2025-10-20 11:54:04,620 - INFO - Found 2 episodes in this month
+2025-10-20 11:54:05,623 - INFO - Processing 2018-05
+2025-10-20 11:54:05,624 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2018/05
+2025-10-20 11:54:05,745 - INFO - Found 2 tables on page
+2025-10-20 11:54:05,745 - INFO - Table 0: 7 rows
+2025-10-20 11:54:05,746 - INFO - Table 1: 12 rows
+2025-10-20 11:54:05,747 - INFO - Table 1 contains 6 episode rows
+2025-10-20 11:54:05,747 - INFO - Successfully parsed: Seincast 180 - The Finale Part 2
+2025-10-20 11:54:05,748 - INFO - Successfully parsed: Seincast 179 - The Finale Part 1
+2025-10-20 11:54:05,748 - INFO - Successfully parsed: Seincast 178 - The Chronicle Series Recap
+2025-10-20 11:54:05,748 - INFO - Successfully parsed: Seincast 177 - The Chronicle Season 9 Recap
+2025-10-20 11:54:05,749 - INFO - Successfully parsed: Seincast 176 - The Puerto Rican Day
+2025-10-20 11:54:05,749 - INFO - Successfully parsed: Seincast 175 - The Maid
+2025-10-20 11:54:05,749 - INFO - Found 6 episodes in this month
+2025-10-20 11:54:06,755 - INFO - Processing 2021-05
+2025-10-20 11:54:06,756 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2021/05
+2025-10-20 11:54:06,873 - INFO - Found 2 tables on page
+2025-10-20 11:54:06,874 - INFO - Table 0: 8 rows
+2025-10-20 11:54:06,874 - INFO - Table 1: 2 rows
+2025-10-20 11:54:06,874 - INFO - Table 1 contains 1 episode rows
+2025-10-20 11:54:06,874 - INFO - Successfully parsed: Seincast - 3 Years Later
+2025-10-20 11:54:06,874 - INFO - Found 1 episodes in this month
+2025-10-20 11:54:07,879 - INFO - Processing 2021-08
+2025-10-20 11:54:07,880 - INFO - Scraping episodes from: https://seincast.libsyn.com/webpage/2021/08
+2025-10-20 11:54:07,970 - INFO - Found 2 tables on page
+2025-10-20 11:54:07,970 - INFO - Table 0: 8 rows
+2025-10-20 11:54:07,972 - INFO - Table 1: 2 rows
+2025-10-20 11:54:07,972 - INFO - Table 1 contains 1 episode rows
+2025-10-20 11:54:07,974 - INFO - Successfully parsed: Seincast - Jonathan Wolff
+2025-10-20 11:54:07,974 - INFO - Found 1 episodes in this month
+2025-10-20 11:54:08,988 - INFO - Saved episodes data to seincast_episodes/episodes_data.json
+2025-10-20 11:54:08,988 - INFO - Starting download of 200 episodes...
+2025-10-20 11:54:08,988 - INFO - Progress: 1/200
+2025-10-20 11:54:08,989 - INFO - Downloading: Seincast004 The Robbery
+2025-10-20 11:54:12,036 - INFO - Downloaded: Seincast004_The_Robbery.mp3
+2025-10-20 11:54:14,041 - INFO - Progress: 2/200
+2025-10-20 11:54:14,042 - INFO - Downloading: Seincast003 The Stake Out
+2025-10-20 11:54:14,157 - ERROR - Error downloading Seincast003 The Stake Out: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))
+2025-10-20 11:54:16,158 - INFO - Progress: 3/200
+2025-10-20 11:54:16,160 - INFO - Downloading: Seincast002 Male Unbonding
+2025-10-20 11:54:19,533 - INFO - Downloaded: Seincast002_Male_Unbonding.mp3
+2025-10-20 11:54:21,538 - INFO - Progress: 4/200
+2025-10-20 11:54:21,540 - INFO - Downloading: Seincast001 The Seinfeld Chronicles
+2025-10-20 11:54:24,510 - INFO - Downloaded: Seincast001_The_Seinfeld_Chronicles.mp3
+2025-10-20 11:54:26,511 - INFO - Progress: 5/200
+2025-10-20 11:54:26,512 - INFO - Downloading: Seincast000 Introductions
+2025-10-20 11:54:27,815 - INFO - Downloaded: Seincast000_Introductions.mp3
+2025-10-20 11:54:29,821 - INFO - Progress: 6/200
+2025-10-20 11:54:29,823 - INFO - Downloading: Seincast 009 - The Baby Shower
+2025-10-20 11:54:33,704 - INFO - Downloaded: Seincast_009_-_The_Baby_Shower.mp3
+2025-10-20 11:54:35,709 - INFO - Progress: 7/200
+2025-10-20 11:54:35,710 - INFO - Downloading: Seincast008 The Busboy
+2025-10-20 11:54:40,037 - INFO - Downloaded: Seincast008_The_Busboy.mp3
+2025-10-20 11:54:42,042 - INFO - Progress: 8/200
+2025-10-20 11:54:42,043 - INFO - Downloading: Seincast007 The Pony Remark
+2025-10-20 11:54:45,706 - INFO - Downloaded: Seincast007_The_Pony_Remark.mp3
+2025-10-20 11:54:47,709 - INFO - Progress: 9/200
+2025-10-20 11:54:47,711 - INFO - Downloading: Seincast006 The Ex-Girlfriend
+2025-10-20 11:54:52,465 - INFO - Downloaded: Seincast006_The_Ex-Girlfriend.mp3
+2025-10-20 11:54:54,466 - INFO - Progress: 10/200
+2025-10-20 11:54:54,467 - INFO - Downloading: Seincast005 The Stock Tip
+2025-10-20 11:54:57,715 - INFO - Downloaded: Seincast005_The_Stock_Tip.mp3
+2025-10-20 11:54:59,716 - INFO - Progress: 11/200
+2025-10-20 11:54:59,718 - INFO - Downloading: Seincast 013 - The Apartment
+2025-10-20 11:55:03,586 - INFO - Downloaded: Seincast_013_-_The_Apartment.mp3
+2025-10-20 11:55:05,590 - INFO - Progress: 12/200
+2025-10-20 11:55:05,591 - INFO - Downloading: Seincast 012 - The Phone Message The Bet aka The Lost Episode
+2025-10-20 11:55:09,951 - INFO - Downloaded: Seincast_012_-_The_Phone_Message__The_Bet_aka_The_Lost_Episode.mp3
+2025-10-20 11:55:11,957 - INFO - Progress: 13/200
+2025-10-20 11:55:11,957 - INFO - Downloading: Seincast 011 - The Chinese Restaurant
+2025-10-20 11:55:16,194 - INFO - Downloaded: Seincast_011_-_The_Chinese_Restaurant.mp3
+2025-10-20 11:55:18,200 - INFO - Progress: 14/200
+2025-10-20 11:55:18,201 - INFO - Downloading: Seincast 010 - The Jacket
+2025-10-20 11:55:22,506 - INFO - Downloaded: Seincast_010_-_The_Jacket.mp3
+2025-10-20 11:55:24,508 - INFO - Progress: 15/200
+2025-10-20 11:55:24,510 - INFO - Downloading: Seincast 018 - The Deal
+2025-10-20 11:55:28,501 - INFO - Downloaded: Seincast_018_-_The_Deal.mp3
+2025-10-20 11:55:30,505 - INFO - Progress: 16/200
+2025-10-20 11:55:30,506 - INFO - Downloading: Seincast 017 - The Revenge
+2025-10-20 11:55:35,056 - INFO - Downloaded: Seincast_017_-_The_Revenge.mp3
+2025-10-20 11:55:37,061 - INFO - Progress: 17/200
+2025-10-20 11:55:37,062 - INFO - Downloading: Seincast 016 - The Heart Attack
+2025-10-20 11:55:41,049 - INFO - Downloaded: Seincast_016_-_The_Heart_Attack.mp3
+2025-10-20 11:55:43,051 - INFO - Progress: 18/200
+2025-10-20 11:55:43,052 - INFO - Downloading: Seincast 015 - The Statue
+2025-10-20 11:55:47,181 - INFO - Downloaded: Seincast_015_-_The_Statue.mp3
+2025-10-20 11:55:49,183 - INFO - Progress: 19/200
+2025-10-20 11:55:49,185 - INFO - Downloading: Seincast 014 - The Stranded
+2025-10-20 11:55:53,295 - INFO - Downloaded: Seincast_014_-_The_Stranded.mp3
+2025-10-20 11:55:55,300 - INFO - Progress: 20/200
+2025-10-20 11:55:55,301 - INFO - Downloading: Seincast 022 - The Library
+2025-10-20 11:55:59,667 - INFO - Downloaded: Seincast_022_-_The_Library.mp3
+2025-10-20 11:56:01,672 - INFO - Progress: 21/200
+2025-10-20 11:56:01,674 - INFO - Downloading: Seincast 021 - The Dog
+2025-10-20 11:56:05,321 - INFO - Downloaded: Seincast_021_-_The_Dog.mp3
+2025-10-20 11:56:07,324 - INFO - Progress: 22/200
+2025-10-20 11:56:07,327 - INFO - Downloading: Seincast 020 - The Truth
+2025-10-20 11:56:10,997 - INFO - Downloaded: Seincast_020_-_The_Truth.mp3
+2025-10-20 11:56:13,002 - INFO - Progress: 23/200
+2025-10-20 11:56:13,003 - INFO - Downloading: Seincast 019 - The Note
+2025-10-20 11:56:16,503 - INFO - Downloaded: Seincast_019_-_The_Note.mp3
+2025-10-20 11:56:18,506 - INFO - Progress: 24/200
+2025-10-20 11:56:18,507 - INFO - Downloading: Seincast 026 - The Tape
+2025-10-20 11:56:22,265 - INFO - Downloaded: Seincast_026_-_The_Tape.mp3
+2025-10-20 11:56:24,271 - INFO - Progress: 25/200
+2025-10-20 11:56:24,272 - INFO - Downloading: Seincast Interview - Peter Mehlman
+2025-10-20 11:56:27,627 - INFO - Downloaded: Seincast_Interview_-_Peter_Mehlman.mp3
+2025-10-20 11:56:29,631 - INFO - Progress: 26/200
+2025-10-20 11:56:29,633 - INFO - Downloading: Seincast 025 - The Cafe
+2025-10-20 11:56:29,808 - ERROR - Error downloading Seincast 025 - The Cafe: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-10-20 11:56:31,811 - INFO - Progress: 27/200
+2025-10-20 11:56:31,813 - INFO - Downloading: Seincast 024 - The Parking Garage
+2025-10-20 11:56:35,396 - INFO - Downloaded: Seincast_024_-_The_Parking_Garage.mp3
+2025-10-20 11:56:37,402 - INFO - Progress: 28/200
+2025-10-20 11:56:37,402 - INFO - Downloading: Seincast 023 - The Pen
+2025-10-20 11:56:41,307 - INFO - Downloaded: Seincast_023_-_The_Pen.mp3
+2025-10-20 11:56:43,311 - INFO - Progress: 29/200
+2025-10-20 11:56:43,311 - INFO - Downloading: Seincast 031 - The Subway
+2025-10-20 11:56:47,677 - INFO - Downloaded: Seincast_031_-_The_Subway.mp3
+2025-10-20 11:56:49,682 - INFO - Progress: 30/200
+2025-10-20 11:56:49,683 - INFO - Downloading: Seincast 030 - The Suicide
+2025-10-20 11:56:54,433 - INFO - Downloaded: Seincast_030_-_The_Suicide.mp3
+2025-10-20 11:56:56,437 - INFO - Progress: 31/200
+2025-10-20 11:56:56,438 - INFO - Downloading: Seincast 029 - The Red Dot
+2025-10-20 11:57:00,846 - INFO - Downloaded: Seincast_029_-_The_Red_Dot.mp3
+2025-10-20 11:57:02,848 - INFO - Progress: 32/200
+2025-10-20 11:57:02,848 - INFO - Downloading: Seincast 028 - The Alternate Side
+2025-10-20 11:57:06,739 - INFO - Downloaded: Seincast_028_-_The_Alternate_Side.mp3
+2025-10-20 11:57:08,741 - INFO - Progress: 33/200
+2025-10-20 11:57:08,741 - INFO - Downloading: Seincast 027 - The Nose Job
+2025-10-20 11:57:12,802 - INFO - Downloaded: Seincast_027_-_The_Nose_Job.mp3
+2025-10-20 11:57:14,808 - INFO - Progress: 34/200
+2025-10-20 11:57:14,811 - INFO - Downloading: Seincast 035 - The Limo
+2025-10-20 11:57:18,916 - INFO - Downloaded: Seincast_035_-_The_Limo.mp3
+2025-10-20 11:57:20,919 - INFO - Progress: 35/200
+2025-10-20 11:57:20,920 - INFO - Downloading: Seincast Review - Fish in the Dark
+2025-10-20 11:57:22,708 - INFO - Downloaded: Seincast_Review_-__Fish_in_the_Dark_.mp3
+2025-10-20 11:57:24,713 - INFO - Progress: 36/200
+2025-10-20 11:57:24,713 - INFO - Downloading: Seincast 034 - The Fix-Up
+2025-10-20 11:57:27,993 - INFO - Downloaded: Seincast_034_-_The_Fix-Up.mp3
+2025-10-20 11:57:29,998 - INFO - Progress: 37/200
+2025-10-20 11:57:30,000 - INFO - Downloading: Seincast 033 - The Boyfriend
+2025-10-20 11:57:35,887 - INFO - Downloaded: Seincast_033_-_The_Boyfriend.mp3
+2025-10-20 11:57:37,897 - INFO - Progress: 38/200
+2025-10-20 11:57:37,901 - INFO - Downloading: Seincast 032 - The Pez Dispenser
+2025-10-20 11:57:42,199 - INFO - Downloaded: Seincast_032_-_The_Pez_Dispenser.mp3
+2025-10-20 11:57:44,205 - INFO - Progress: 39/200
+2025-10-20 11:57:44,206 - INFO - Downloading: Seincast 039 - The Keys
+2025-10-20 11:57:47,906 - INFO - Downloaded: Seincast_039_-_The_Keys.mp3
+2025-10-20 11:57:49,913 - INFO - Progress: 40/200
+2025-10-20 11:57:49,916 - INFO - Downloading: Seincast 038 - The Parking Space
+2025-10-20 11:57:54,028 - INFO - Downloaded: Seincast_038_-_The_Parking_Space.mp3
+2025-10-20 11:57:56,028 - INFO - Progress: 41/200
+2025-10-20 11:57:56,030 - INFO - Downloading: Seincast 037 - The Letter
+2025-10-20 11:58:00,014 - INFO - Downloaded: Seincast_037_-_The_Letter.mp3
+2025-10-20 11:58:02,015 - INFO - Progress: 42/200
+2025-10-20 11:58:02,016 - INFO - Downloading: Seincast 036 - The Good Samaritan
+2025-10-20 11:58:05,833 - INFO - Downloaded: Seincast_036_-_The_Good_Samaritan.mp3
+2025-10-20 11:58:07,838 - INFO - Progress: 43/200
+2025-10-20 11:58:07,839 - INFO - Downloading: Seincast 046 - The Watch
+2025-10-20 11:58:12,367 - INFO - Downloaded: Seincast_046_-_The_Watch.mp3
+2025-10-20 11:58:14,373 - INFO - Progress: 44/200
+2025-10-20 11:58:14,373 - INFO - Downloading: Seincast News - Hulu Lands Seinfeld Streaming Deal
+2025-10-20 11:58:15,904 - INFO - Downloaded: Seincast_News_-_Hulu_Lands__Seinfeld__Streaming_Deal.mp3
+2025-10-20 11:58:17,908 - INFO - Progress: 45/200
+2025-10-20 11:58:17,909 - INFO - Downloading: Seincast 045 - The Wallet
+2025-10-20 11:58:21,809 - INFO - Downloaded: Seincast_045_-_The_Wallet.mp3
+2025-10-20 11:58:23,811 - INFO - Progress: 46/200
+2025-10-20 11:58:23,812 - INFO - Downloading: Seincast 043 044 - The Pitch The Ticket
+2025-10-20 11:58:30,439 - INFO - Downloaded: Seincast_043_044_-_The_Pitch__The_Ticket.mp3
+2025-10-20 11:58:32,445 - INFO - Progress: 47/200
+2025-10-20 11:58:32,445 - INFO - Downloading: Seincast 042 - The Trip Part 2
+2025-10-20 11:58:35,788 - INFO - Downloaded: Seincast_042_-_The_Trip_Part_2.mp3
+2025-10-20 11:58:37,792 - INFO - Progress: 48/200
+2025-10-20 11:58:37,792 - INFO - Downloading: Seincast 041 - The Trip Part 1
+2025-10-20 11:58:42,236 - INFO - Downloaded: Seincast_041_-_The_Trip_Part_1.mp3
+2025-10-20 11:58:44,241 - INFO - Progress: 49/200
+2025-10-20 11:58:44,242 - INFO - Downloading: Seincast Recap Seasons 1-3
+2025-10-20 11:58:47,873 - INFO - Downloaded: Seincast_Recap__Seasons_1-3.mp3
+2025-10-20 11:58:49,878 - INFO - Progress: 50/200
+2025-10-20 11:58:49,879 - INFO - Downloading: Seincast 050 - The Virgin
+2025-10-20 11:58:50,098 - ERROR - Error downloading Seincast 050 - The Virgin: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-10-20 11:58:52,099 - INFO - Progress: 51/200
+2025-10-20 11:58:52,100 - INFO - Downloading: Seincast 049 - The Opera
+2025-10-20 11:58:56,320 - INFO - Downloaded: Seincast_049_-_The_Opera.mp3
+2025-10-20 11:58:58,326 - INFO - Progress: 52/200
+2025-10-20 11:58:58,327 - INFO - Downloading: Seincast 048 - The Cheever Letters
+2025-10-20 11:59:02,681 - INFO - Downloaded: Seincast_048_-_The_Cheever_Letters.mp3
+2025-10-20 11:59:04,686 - INFO - Progress: 53/200
+2025-10-20 11:59:04,687 - INFO - Downloading: Seincast 047 - The Bubble Boy
+2025-10-20 11:59:09,650 - INFO - Downloaded: Seincast_047_-_The_Bubble_Boy.mp3
+2025-10-20 11:59:11,655 - INFO - Progress: 54/200
+2025-10-20 11:59:11,656 - INFO - Downloading: Seincast 054 - The Visa
+2025-10-20 11:59:15,918 - INFO - Downloaded: Seincast_054_-_The_Visa.mp3
+2025-10-20 11:59:17,923 - INFO - Progress: 55/200
+2025-10-20 11:59:17,924 - INFO - Downloading: Seincast 053 - The Pick
+2025-10-20 11:59:22,253 - INFO - Downloaded: Seincast_053_-_The_Pick.mp3
+2025-10-20 11:59:24,256 - INFO - Progress: 56/200
+2025-10-20 11:59:24,257 - INFO - Downloading: Seincast 052 - The Airport
+2025-10-20 11:59:28,349 - INFO - Downloaded: Seincast_052_-_The_Airport.mp3
+2025-10-20 11:59:30,355 - INFO - Progress: 57/200
+2025-10-20 11:59:30,356 - INFO - Downloading: Seincast 051 - The Contest
+2025-10-20 11:59:35,406 - INFO - Downloaded: Seincast_051_-_The_Contest.mp3
+2025-10-20 11:59:37,407 - INFO - Progress: 58/200
+2025-10-20 11:59:37,408 - INFO - Downloading: Seincast 059 - The Implant
+2025-10-20 11:59:41,126 - INFO - Downloaded: Seincast_059_-_The_Implant.mp3
+2025-10-20 11:59:43,131 - INFO - Progress: 59/200
+2025-10-20 11:59:43,131 - INFO - Downloading: Seincast 058 - The Old Man
+2025-10-20 11:59:46,913 - INFO - Downloaded: Seincast_058_-_The_Old_Man.mp3
+2025-10-20 11:59:48,918 - INFO - Progress: 60/200
+2025-10-20 11:59:48,919 - INFO - Downloading: Seincast 057 - The Shoes
+2025-10-20 11:59:52,434 - INFO - Downloaded: Seincast_057_-_The_Shoes.mp3
+2025-10-20 11:59:54,436 - INFO - Progress: 61/200
+2025-10-20 11:59:54,437 - INFO - Downloading: Seincast 056 - The Outing
+2025-10-20 11:59:58,666 - INFO - Downloaded: Seincast_056_-_The_Outing.mp3
+2025-10-20 12:00:00,671 - INFO - Progress: 62/200
+2025-10-20 12:00:00,676 - INFO - Downloading: Seincast 055 - The Movie
+2025-10-20 12:00:04,904 - INFO - Downloaded: Seincast_055_-_The_Movie.mp3
+2025-10-20 12:00:06,909 - INFO - Progress: 63/200
+2025-10-20 12:00:06,909 - INFO - Downloading: Seincast 064 - The Pilot Part 2
+2025-10-20 12:00:10,377 - INFO - Downloaded: Seincast_064_-_The_Pilot_Part_2.mp3
+2025-10-20 12:00:12,383 - INFO - Progress: 64/200
+2025-10-20 12:00:12,385 - INFO - Downloading: Seincast 063 - The Pilot P1
+2025-10-20 12:00:15,963 - INFO - Downloaded: Seincast_063_-_The_Pilot_P1.mp3
+2025-10-20 12:00:17,966 - INFO - Progress: 65/200
+2025-10-20 12:00:17,967 - INFO - Downloading: Seincast 062 - The Smelly Car
+2025-10-20 12:00:21,721 - INFO - Downloaded: Seincast_062_-_The_Smelly_Car.mp3
+2025-10-20 12:00:23,726 - INFO - Progress: 66/200
+2025-10-20 12:00:23,728 - INFO - Downloading: Seincast 061 - The Junior Mint
+2025-10-20 12:00:27,746 - INFO - Downloaded: Seincast_061_-_The_Junior_Mint.mp3
+2025-10-20 12:00:29,751 - INFO - Progress: 67/200
+2025-10-20 12:00:29,752 - INFO - Downloading: Seincast 060 - The Handicap Spot
+2025-10-20 12:00:34,200 - INFO - Downloaded: Seincast_060_-_The_Handicap_Spot.mp3
+2025-10-20 12:00:36,206 - INFO - Progress: 68/200
+2025-10-20 12:00:36,207 - INFO - Downloading: Seincast Interview - Peter Mehlman 2
+2025-10-20 12:00:39,763 - INFO - Downloaded: Seincast_Interview_-_Peter_Mehlman_2.mp3
+2025-10-20 12:00:41,772 - INFO - Progress: 69/200
+2025-10-20 12:00:41,773 - INFO - Downloading: Seincast Interview - Tom Leopold
+2025-10-20 12:00:45,986 - INFO - Downloaded: Seincast_Interview_-_Tom_Leopold.mp3
+2025-10-20 12:00:47,990 - INFO - Progress: 70/200
+2025-10-20 12:00:47,991 - INFO - Downloading: Seincast Recap Season 4
+2025-10-20 12:00:53,613 - INFO - Downloaded: Seincast_Recap__Season_4.mp3
+2025-10-20 12:00:55,619 - INFO - Progress: 71/200
+2025-10-20 12:00:55,620 - INFO - Downloading: Seincast 069 - The Bris
+2025-10-20 12:00:59,901 - INFO - Downloaded: Seincast_069_-_The_Bris.mp3
+2025-10-20 12:01:01,906 - INFO - Progress: 72/200
+2025-10-20 12:01:01,906 - INFO - Downloading: Seincast 068 - The Sniffing Accountant
+2025-10-20 12:01:06,194 - INFO - Downloaded: Seincast_068_-_The_Sniffing_Accountant.mp3
+2025-10-20 12:01:08,198 - INFO - Progress: 73/200
+2025-10-20 12:01:08,199 - INFO - Downloading: Seincast 067 - The Puffy Shirt
+2025-10-20 12:01:12,363 - INFO - Downloaded: Seincast_067_-_The_Puffy_Shirt.mp3
+2025-10-20 12:01:14,369 - INFO - Progress: 74/200
+2025-10-20 12:01:14,371 - INFO - Downloading: Seincast 066 - The Glasses
+2025-10-20 12:01:18,795 - INFO - Downloaded: Seincast_066_-_The_Glasses.mp3
+2025-10-20 12:01:20,801 - INFO - Progress: 75/200
+2025-10-20 12:01:20,801 - INFO - Downloading: Seincast 065 - The Mango
+2025-10-20 12:01:25,138 - INFO - Downloaded: Seincast_065_-_The_Mango.mp3
+2025-10-20 12:01:27,140 - INFO - Progress: 76/200
+2025-10-20 12:01:27,141 - INFO - Downloading: Seincast 073 - The Masseuse
+2025-10-20 12:01:31,457 - INFO - Downloaded: Seincast_073_-_The_Masseuse.mp3
+2025-10-20 12:01:33,462 - INFO - Progress: 77/200
+2025-10-20 12:01:33,463 - INFO - Downloading: Seincast 072 - The Barber
+2025-10-20 12:01:37,899 - INFO - Downloaded: Seincast_072_-_The_Barber.mp3
+2025-10-20 12:01:39,901 - INFO - Progress: 78/200
+2025-10-20 12:01:39,905 - INFO - Downloading: Seincast 071 - The Non-Fat Yogurt
+2025-10-20 12:01:44,583 - INFO - Downloaded: Seincast_071_-_The_Non-Fat_Yogurt.mp3
+2025-10-20 12:01:46,592 - INFO - Progress: 79/200
+2025-10-20 12:01:46,592 - INFO - Downloading: Seincast 070 - The Lip Reader
+2025-10-20 12:01:51,152 - INFO - Downloaded: Seincast_070_-_The_Lip_Reader.mp3
+2025-10-20 12:01:53,158 - INFO - Progress: 80/200
+2025-10-20 12:01:53,159 - INFO - Downloading: Seincast 078 - The Dinner Party
+2025-10-20 12:01:57,474 - INFO - Downloaded: Seincast_078_-_The_Dinner_Party.mp3
+2025-10-20 12:01:59,478 - INFO - Progress: 81/200
+2025-10-20 12:01:59,478 - INFO - Downloading: Seincast 077 - The Marine Biologist
+2025-10-20 12:02:04,228 - INFO - Downloaded: Seincast_077_-_The_Marine_Biologist.mp3
+2025-10-20 12:02:06,234 - INFO - Progress: 82/200
+2025-10-20 12:02:06,235 - INFO - Downloading: Seincast 076 - The Stall
+2025-10-20 12:02:10,468 - INFO - Downloaded: Seincast_076_-_The_Stall.mp3
+2025-10-20 12:02:12,472 - INFO - Progress: 83/200
+2025-10-20 12:02:12,472 - INFO - Downloading: Seincast 075 - The Conversion
+2025-10-20 12:02:17,161 - INFO - Downloaded: Seincast_075_-_The_Conversion.mp3
+2025-10-20 12:02:19,167 - INFO - Progress: 84/200
+2025-10-20 12:02:19,168 - INFO - Downloading: Seincast 074 - The Cigar Store Indian
+2025-10-20 12:02:23,528 - INFO - Downloaded: Seincast_074_-_The_Cigar_Store_Indian.mp3
+2025-10-20 12:02:25,534 - INFO - Progress: 85/200
+2025-10-20 12:02:25,535 - INFO - Downloading: Seincast 083 - The Raincoats Part 2
+2025-10-20 12:02:28,508 - INFO - Downloaded: Seincast_083_-_The_Raincoats_Part_2.mp3
+2025-10-20 12:02:30,509 - INFO - Progress: 86/200
+2025-10-20 12:02:30,510 - INFO - Downloading: Seincast 082 - The Raincoats Part 1
+2025-10-20 12:02:33,857 - INFO - Downloaded: Seincast_082_-_The_Raincoats_Part_1.mp3
+2025-10-20 12:02:35,859 - INFO - Progress: 87/200
+2025-10-20 12:02:35,859 - INFO - Downloading: Seincast 081 - The Wife
+2025-10-20 12:02:40,705 - INFO - Downloaded: Seincast_081_-_The_Wife.mp3
+2025-10-20 12:02:42,708 - INFO - Progress: 88/200
+2025-10-20 12:02:42,708 - INFO - Downloading: Seincast 080 - The Stand-In
+2025-10-20 12:02:47,593 - INFO - Downloaded: Seincast_080_-_The_Stand-In.mp3
+2025-10-20 12:02:49,603 - INFO - Progress: 89/200
+2025-10-20 12:02:49,604 - INFO - Downloading: Seincast 079 - The Pie
+2025-10-20 12:02:54,990 - INFO - Downloaded: Seincast_079_-_The_Pie.mp3
+2025-10-20 12:02:56,994 - INFO - Progress: 90/200
+2025-10-20 12:02:56,994 - INFO - Downloading: Seincast Recap - Season 5
+2025-10-20 12:03:01,615 - INFO - Downloaded: Seincast_Recap_-_Season_5.mp3
+2025-10-20 12:03:03,617 - INFO - Progress: 91/200
+2025-10-20 12:03:03,618 - INFO - Downloading: Seincast 086 - The Opposite
+2025-10-20 12:03:08,105 - INFO - Downloaded: Seincast_086_-_The_Opposite.mp3
+2025-10-20 12:03:10,110 - INFO - Progress: 92/200
+2025-10-20 12:03:10,111 - INFO - Downloading: Seincast 085 - The Hamptons
+2025-10-20 12:03:14,768 - INFO - Downloaded: Seincast_085_-_The_Hamptons.mp3
+2025-10-20 12:03:16,772 - INFO - Progress: 93/200
+2025-10-20 12:03:16,773 - INFO - Downloading: Seincast 084 - The Fire
+2025-10-20 12:03:21,384 - INFO - Downloaded: Seincast_084_-_The_Fire.mp3
+2025-10-20 12:03:23,385 - INFO - Progress: 94/200
+2025-10-20 12:03:23,386 - INFO - Downloading: Seincast Interview - Melanie Smith
+2025-10-20 12:03:27,084 - INFO - Downloaded: Seincast_Interview_-_Melanie_Smith.mp3
+2025-10-20 12:03:29,085 - INFO - Progress: 95/200
+2025-10-20 12:03:29,086 - INFO - Downloading: Seincast Interview - Danny Woodburn
+2025-10-20 12:03:31,044 - INFO - Downloaded: Seincast_Interview_-_Danny_Woodburn.mp3
+2025-10-20 12:03:33,048 - INFO - Progress: 96/200
+2025-10-20 12:03:33,049 - INFO - Downloading: Seincast 090 - The Chinese Woman
+2025-10-20 12:03:37,238 - INFO - Downloaded: Seincast_090_-_The_Chinese_Woman.mp3
+2025-10-20 12:03:39,243 - INFO - Progress: 97/200
+2025-10-20 12:03:39,244 - INFO - Downloading: Seincast 089 - The Pledge Drive
+2025-10-20 12:03:43,420 - INFO - Downloaded: Seincast_089_-_The_Pledge_Drive.mp3
+2025-10-20 12:03:45,426 - INFO - Progress: 98/200
+2025-10-20 12:03:45,426 - INFO - Downloading: Seincast 088 - The Big Salad
+2025-10-20 12:03:50,164 - INFO - Downloaded: Seincast_088_-_The_Big_Salad.mp3
+2025-10-20 12:03:52,169 - INFO - Progress: 99/200
+2025-10-20 12:03:52,171 - INFO - Downloading: Seincast 087 - The Chaperone
+2025-10-20 12:03:56,749 - INFO - Downloaded: Seincast_087_-_The_Chaperone.mp3
+2025-10-20 12:03:58,751 - INFO - Progress: 100/200
+2025-10-20 12:03:58,751 - INFO - Downloading: Seincast 092 - The Gymnast
+2025-10-20 12:04:03,643 - INFO - Downloaded: Seincast_092_-_The_Gymnast.mp3
+2025-10-20 12:04:05,647 - INFO - Progress: 101/200
+2025-10-20 12:04:05,648 - INFO - Downloading: Seincast Update
+2025-10-20 12:04:06,598 - INFO - Downloaded: Seincast_Update.mp3
+2025-10-20 12:04:08,601 - INFO - Progress: 102/200
+2025-10-20 12:04:08,601 - INFO - Downloading: Seincast 091 - The Couch
+2025-10-20 12:04:12,984 - INFO - Downloaded: Seincast_091_-_The_Couch.mp3
+2025-10-20 12:04:14,988 - INFO - Progress: 103/200
+2025-10-20 12:04:14,989 - INFO - Downloading: Seincast 097 - The Switch
+2025-10-20 12:04:18,834 - INFO - Downloaded: Seincast_097_-_The_Switch.mp3
+2025-10-20 12:04:20,837 - INFO - Progress: 104/200
+2025-10-20 12:04:20,838 - INFO - Downloading: Seincast 096 - The Race
+2025-10-20 12:04:26,108 - INFO - Downloaded: Seincast_096_-_The_Race.mp3
+2025-10-20 12:04:28,114 - INFO - Progress: 105/200
+2025-10-20 12:04:28,114 - INFO - Downloading: Seincast 095 - The Secretary
+2025-10-20 12:04:32,341 - INFO - Downloaded: Seincast_095_-_The_Secretary.mp3
+2025-10-20 12:04:34,347 - INFO - Progress: 106/200
+2025-10-20 12:04:34,348 - INFO - Downloading: Seincast 094 - The Mom and Pop Store
+2025-10-20 12:04:39,401 - INFO - Downloaded: Seincast_094_-_The_Mom_and_Pop_Store.mp3
+2025-10-20 12:04:41,403 - INFO - Progress: 107/200
+2025-10-20 12:04:41,404 - INFO - Downloading: Seincast 093 - The Soup
+2025-10-20 12:04:45,991 - INFO - Downloaded: Seincast_093_-_The_Soup.mp3
+2025-10-20 12:04:47,992 - INFO - Progress: 108/200
+2025-10-20 12:04:47,994 - INFO - Downloading: Seincast 101 - The Highlights of 100 Part 2
+2025-10-20 12:04:51,953 - INFO - Downloaded: Seincast_101_-_The_Highlights_of_100_Part_2.mp3
+2025-10-20 12:04:53,959 - INFO - Progress: 109/200
+2025-10-20 12:04:53,963 - INFO - Downloading: Seincast 100 - The Highlights of 100 Part 1
+2025-10-20 12:04:57,663 - INFO - Downloaded: Seincast_100_-_The_Highlights_of_100_Part_1.mp3
+2025-10-20 12:04:59,668 - INFO - Progress: 110/200
+2025-10-20 12:04:59,668 - INFO - Downloading: Seincast Update - 100th Episode
+2025-10-20 12:05:00,590 - INFO - Downloaded: Seincast_Update_-_100th_Episode.mp3
+2025-10-20 12:05:02,593 - INFO - Progress: 111/200
+2025-10-20 12:05:02,594 - INFO - Downloading: Seincast 099 - The Scofflaw
+2025-10-20 12:05:06,892 - INFO - Downloaded: Seincast_099_-_The_Scofflaw.mp3
+2025-10-20 12:05:08,894 - INFO - Progress: 112/200
+2025-10-20 12:05:08,895 - INFO - Downloading: Seincast 098 - The Label Maker
+2025-10-20 12:05:13,090 - INFO - Downloaded: Seincast_098_-_The_Label_Maker.mp3
+2025-10-20 12:05:15,094 - INFO - Progress: 113/200
+2025-10-20 12:05:15,095 - INFO - Downloading: Seincast Interview - Jennifer Armstrong
+2025-10-20 12:05:18,246 - INFO - Downloaded: Seincast_Interview_-_Jennifer_Armstrong.mp3
+2025-10-20 12:05:20,252 - INFO - Progress: 114/200
+2025-10-20 12:05:20,252 - INFO - Downloading: Seincast 105 - The Jimmy
+2025-10-20 12:05:24,352 - INFO - Downloaded: Seincast_105_-_The_Jimmy.mp3
+2025-10-20 12:05:26,358 - INFO - Progress: 115/200
+2025-10-20 12:05:26,358 - INFO - Downloading: Seincast 104 - The Doorman
+2025-10-20 12:05:30,530 - INFO - Downloaded: Seincast_104_-_The_Doorman.mp3
+2025-10-20 12:05:32,534 - INFO - Progress: 116/200
+2025-10-20 12:05:32,535 - INFO - Downloading: Seincast 103 - The Kiss Hello
+2025-10-20 12:05:36,630 - INFO - Downloaded: Seincast_103_-_The_Kiss_Hello.mp3
+2025-10-20 12:05:38,635 - INFO - Progress: 117/200
+2025-10-20 12:05:38,635 - INFO - Downloading: Seincast 102 - The Beard
+2025-10-20 12:05:42,692 - INFO - Downloaded: Seincast_102_-_The_Beard.mp3
+2025-10-20 12:05:44,697 - INFO - Progress: 118/200
+2025-10-20 12:05:44,698 - INFO - Downloading: Seincast 110 - The Understudy
+2025-10-20 12:05:49,149 - INFO - Downloaded: Seincast_110_-_The_Understudy.mp3
+2025-10-20 12:05:51,155 - INFO - Progress: 119/200
+2025-10-20 12:05:51,156 - INFO - Downloading: Seincast 109 - The Face Painter
+2025-10-20 12:05:55,576 - INFO - Downloaded: Seincast_109_-_The_Face_Painter.mp3
+2025-10-20 12:05:57,581 - INFO - Progress: 120/200
+2025-10-20 12:05:57,582 - INFO - Downloading: Seincast 108 - The Diplomats Club
+2025-10-20 12:06:02,451 - INFO - Downloaded: Seincast_108_-_The_Diplomats_Club.mp3
+2025-10-20 12:06:04,454 - INFO - Progress: 121/200
+2025-10-20 12:06:04,454 - INFO - Downloading: Seincast 107 - The Fusilli Jerry
+2025-10-20 12:06:08,696 - INFO - Downloaded: Seincast_107_-_The_Fusilli_Jerry.mp3
+2025-10-20 12:06:10,702 - INFO - Progress: 122/200
+2025-10-20 12:06:10,702 - INFO - Downloading: Seincast 106 - The Doodle
+2025-10-20 12:06:14,322 - INFO - Downloaded: Seincast_106_-_The_Doodle.mp3
+2025-10-20 12:06:16,326 - INFO - Progress: 123/200
+2025-10-20 12:06:16,327 - INFO - Downloading: Seincast 112 - The Postponement
+2025-10-20 12:06:20,990 - INFO - Downloaded: Seincast_112_-_The_Postponement.mp3
+2025-10-20 12:06:22,999 - INFO - Progress: 124/200
+2025-10-20 12:06:22,999 - INFO - Downloading: Seincast 111 - The Engagement
+2025-10-20 12:06:28,346 - INFO - Downloaded: Seincast_111_-_The_Engagement.mp3
+2025-10-20 12:06:30,352 - INFO - Progress: 125/200
+2025-10-20 12:06:30,353 - INFO - Downloading: Seincast Recap - Season 6
+2025-10-20 12:06:37,096 - INFO - Downloaded: Seincast_Recap_-_Season_6.mp3
+2025-10-20 12:06:39,098 - INFO - Progress: 126/200
+2025-10-20 12:06:39,101 - INFO - Downloading: Seincast 116 - The Soup Nazi
+2025-10-20 12:06:44,408 - INFO - Downloaded: Seincast_116_-_The_Soup_Nazi.mp3
+2025-10-20 12:06:46,412 - INFO - Progress: 127/200
+2025-10-20 12:06:46,413 - INFO - Downloading: Seincast 115 - The Hot Tub
+2025-10-20 12:06:50,788 - INFO - Downloaded: Seincast_115_-_The_Hot_Tub.mp3
+2025-10-20 12:06:52,790 - INFO - Progress: 128/200
+2025-10-20 12:06:52,790 - INFO - Downloading: Seincast 114 - The Wink
+2025-10-20 12:06:56,350 - INFO - Downloaded: Seincast_114_-_The_Wink.mp3
+2025-10-20 12:06:58,355 - INFO - Progress: 129/200
+2025-10-20 12:06:58,356 - INFO - Downloading: Seincast 113 - The Maestro
+2025-10-20 12:07:02,975 - INFO - Downloaded: Seincast_113_-_The_Maestro.mp3
+2025-10-20 12:07:04,981 - INFO - Progress: 130/200
+2025-10-20 12:07:04,983 - INFO - Downloading: Seincast 120 - The Gum
+2025-10-20 12:07:09,139 - INFO - Downloaded: Seincast_120_-_The_Gum.mp3
+2025-10-20 12:07:11,146 - INFO - Progress: 131/200
+2025-10-20 12:07:11,147 - INFO - Downloading: Seincast 119 - The Sponge
+2025-10-20 12:07:15,755 - INFO - Downloaded: Seincast_119_-_The_Sponge.mp3
+2025-10-20 12:07:17,763 - INFO - Progress: 132/200
+2025-10-20 12:07:17,765 - INFO - Downloading: Seincast 118 - The Pool Guy
+2025-10-20 12:07:23,023 - INFO - Downloaded: Seincast_118_-_The_Pool_Guy.mp3
